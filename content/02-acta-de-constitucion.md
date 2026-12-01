@@ -45,13 +45,17 @@ authors: Mateo Astudillo, Ignacio Ávila
 
 ## 3. Necesidades del Cliente
 
-- **Necesidad del grupo de administradores de Bioingeniería:**
-  - **Plataforma de carga centralizada:** Disponer de un repositorio único para almacenar y organizar señales biomédicas fisiológicas.
-  - **Gestión de datos:** Interfaz de administración para cargar datos del registro (frecuencia de muestreo, canales, unidades).
-  - **Compatibilidad con EDF (European Data Format):** Compatibilidad ".edf" para asegurar que el visor gráfico pueda interpretarlos sin errores.
-- **Necesidad del Usuario Final / Consumidor (Estudiantes y Docentes de Medicina y Salud):**
-  - **Entorno web:** Acceso directo vía navegador web a señales clínicas reales para ejercitación académica.
-  - **Visualización interactiva:** Capacidad de analizar registros gráficos.
+**Universidad Nacional de Villa Mercedes (UNViMe)**  
+Superar la falta de soberanía y control institucional sobre los registros biomédicos generados en su ámbito académico, así como la ausencia de recursos propios que respalden la enseñanza práctica en ciencias de la salud y la divulgación universitaria.
+
+**GAB (Grupo de Bioingeniería)**  
+Resolver la dispersión de las bioseñales recolectadas en hospitales e instituciones sanitarias asociadas, ante la falta de un entorno centralizado y seguro que permita resguardarlas a largo plazo.
+
+**Docentes de Cátedra**  
+Subsanar la dificultad de disponer de casos clínicos locales, ordenados y contextualizados para sus clases, dado que las alternativas públicas disponibles no permiten incorporar ni estructurar registros propios con fines pedagógicos.
+
+**Estudiantes (ECS / EM)**  
+Eliminar las barreras técnicas y de acceso que dificultan ejercitar el análisis de señales clínicas de forma autónoma, actualmente limitadas por la dependencia de programas de escritorio, requisitos de instalación y licencias comerciales.
 
 ## 4. Restricciones del Proyecto
 
@@ -59,9 +63,6 @@ authors: Mateo Astudillo, Ignacio Ávila
   - El proyecto debe finalizar el **15 de febrero de 2027** para adaptarse al cierre del calendario académico lectivo.
 - **Restricciones Económicas y de Recursos:**
   - Despliegue bajo esquema de desembolso directo de **$0 USD** en infraestructura comercial (moneda declarada), priorizando el uso de servidores institucionales de la UNViMe o plataformas _cloud_ en capas gratuitas (ej. Vercel).
-- **Restricciones Técnicas:**
-  - Soporte exclusivo para archivos biomédicos estándar .edf (European Data Format).
-  - Funcionamiento en navegadores web modernos sin instalación de plugins, clientes de escritorio ni extensiones.
 - **Restricciones Legales:**
   - Anonimización absoluta e irreversible de cualquier dato personal o clínico de pacientes reales en cumplimiento con normativas éticas de salud.
 
