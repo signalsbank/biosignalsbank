@@ -1,12 +1,12 @@
 ---
 project: BioSignal
-version: 1.0
+version: 1.2
 title: 0. Contexto del Proyecto
 aliases:
   - Contexto del Proyecto
   - Contexto BioSignal
 authors: Mateo Astudillo, Ignacio Ávila
-date: 2026-11-09
+date: 2026-12-01
 ---
 
 # Contexto del Proyecto — BioSignal
@@ -163,7 +163,7 @@ Quedan **fuera** del alcance:
 | ID        | Entregable                                 |
 | :-------- | :----------------------------------------- |
 | **EJ-01** | Acta de Constitución aprobada y versionada |
-| **EJ-02** | ERS + Matriz de Trazabilidad               |
+| **EJ-02** | Enunciado del alcance + ERS + RTM          |
 | **EJ-03** | Repositorios de código versionados con CI  |
 | **EJ-04** | Reporte consolidado de QA                  |
 | **EJ-05** | Acta de despliegue en producción           |
@@ -445,7 +445,7 @@ PMBOK 7 no prescribe 49 procesos: propone **12 principios** y **8 dominios de de
 | Gestionar el conocimiento                                        | 10                |
 | Adquirir / desarrollar / dirigir al equipo                       | 11 y 13           |
 | Controlar cronograma y costos con EVM                            | 06, 12 y reportes |
-| Cerrar proyecto o fase                                           | 06 (1.1.5)        |
+| Cerrar proyecto o fase                                           | 06 (1.1.6)        |
 
 ### 13.5. Lo que se deja fuera o se adapta (registro de tailoring)
 
@@ -477,24 +477,27 @@ Si BioSignal fuera un proyecto real, habría que:
 
 ## 14. Mapa de consignas, documentos y PMBOK 7
 
-| Consigna                       | Documento principal                                      | Dominio / principio PMBOK 7         | Estado                         |
-| :----------------------------- | :------------------------------------------------------- | :---------------------------------- | :----------------------------- |
-| 02 — Acta de Constitución      | `02-acta-de-constitucion.md`                             | Interesados, Planificación, Entrega | Publicado                      |
-| 02b — Comunicaciones           | `02b-gestion-de-las-comunicaciones.md`                   | Interesados                         | Publicado                      |
-| 02b — Partes Interesadas       | `02b-gestion-de-las-partes-interesadas.md`               | Interesados                         | Publicado                      |
-| 03 — Requisitos                | `03-especificacion-de-requisitos.md`                     | Planificación, Entrega              | Publicado                      |
-| 04 — Enunciado del Alcance     | `04-enunciado-del-alance-del-proyecto.md`                | Planificación                       | Publicado                      |
-| 05 — EDT                       | `05-estructura-de-desglose-detrabajo.md`                 | Planificación                       | Publicado                      |
-| 06 — Diccionario del EDT       | `06-diccionario-del-edt.md`                              | Planificación, Medición             | Publicado                      |
-| 06b — Actividades en Jira      | Evidencia externa / diccionario                          | Trabajo del Proyecto, Planificación | **No versionado en este repo** |
-| 07 — Matriz de Trazabilidad    | `07-matriz-de-trazabilidad-de-requisitos.md`             | Planificación, Medición             | Publicado                      |
-| XX — Matriz de Riesgos         | `XX-matriz-de-riesgos.md`                                | Incertidumbre                       | Publicado                      |
-| 08 — Adquisiciones             | `08-gestion-de-adquisiciones.md`                         | Trabajo del Proyecto                | Publicado                      |
-| 09 — Cambios y configuración   | `09-gestion-y-control-de-cambios.md`                     | Trabajo del Proyecto, Planificación | Publicado                      |
-| 10 — Conocimiento              | `10-gestion-de-conocimiento.md`                          | Trabajo del Proyecto, Equipo        | Publicado                      |
-| 11 — Competencias              | `11-matriz-de-competencias.md` + `evaluacion-de-planes/` | Equipo                              | Publicado                      |
-| 12 — Calidad                   | `12-gestion-de-calidad.md`                               | Entrega, Medición                   | Publicado                      |
-| 13 — Evaluaciones de desempeño | `13-evaluaciones-de-desempeño.md` + carpeta              | Equipo, Medición                    | Publicado                      |
+| Consigna                           | Documento principal                                      | Dominio / principio PMBOK 7         | Estado                         |
+| :--------------------------------- | :------------------------------------------------------- | :---------------------------------- | :----------------------------- |
+| 02 — Acta de Constitución          | `02-acta-de-constitucion.md`                             | Interesados, Planificación, Entrega | Publicado                      |
+| 02b — Comunicaciones               | `02b-gestion-de-las-comunicaciones.md`                   | Interesados                         | Publicado                      |
+| 02b — Partes Interesadas           | `02b-gestion-de-las-partes-interesadas.md`               | Interesados                         | Publicado                      |
+| 03 — Requisitos                    | `03-especificacion-de-requisitos.md`                     | Planificación, Entrega              | Publicado                      |
+| 04 — Enunciado del Alcance         | `04-enunciado-del-alance-del-proyecto.md` (EDT 1.1.3)    | Planificación                       | Publicado                      |
+| 05 — EDT                           | `05-estructura-de-desglose-detrabajo.md`                 | Planificación                       | Publicado                      |
+| 06 — Diccionario del EDT           | `06-diccionario-del-edt.md`                              | Planificación, Medición             | Publicado                      |
+| 06b — Actividades en Jira          | Evidencia externa / diccionario                          | Trabajo del Proyecto, Planificación | **No versionado en este repo** |
+| 07 — Matriz de Trazabilidad        | `07-matriz-de-trazabilidad-de-requisitos.md`             | Planificación, Medición             | Publicado                      |
+| XX — Matriz de Riesgos             | `XX-matriz-de-riesgos.md`                                | Incertidumbre                       | Publicado                      |
+| 08 — Adquisiciones                 | `08-gestion-de-adquisiciones.md`                         | Trabajo del Proyecto                | Publicado                      |
+| 09 — Cambios y configuración       | `09-gestion-y-control-de-cambios.md`                     | Trabajo del Proyecto, Planificación | Publicado                      |
+| 10 — Conocimiento                  | `10-gestion-de-conocimiento.md`                          | Trabajo del Proyecto, Equipo        | Publicado                      |
+| 11 — Competencias                  | `11-matriz-de-competencias.md` + `evaluacion-de-planes/` | Equipo                              | Publicado                      |
+| 12 — Calidad                       | `12-gestion-de-calidad.md`                               | Entrega, Medición                   | Publicado                      |
+| 13 — Evaluaciones de desempeño     | `13-evaluaciones-de-desempeño.md` + carpeta              | Equipo, Medición                    | Publicado                      |
+| EDT 1.1.4 — Plan para la dirección | `XX-plan-para-la-direccion-del-proyecto.md`              | Planificación, Medición             | Publicado                      |
+| EDT 1.1.5 — Reportes de avance     | `XX-reportes-de-avance-y-seguimiento.md`                 | Medición, Trabajo del Proyecto      | Publicado                      |
+| EDT 1.1.6 — Acta de cierre         | `XX-acta-de-cierre-del-proyecto.md`                      | Entrega, Medición                   | Publicado (v0.9, para firma)   |
 
 ## 15. Estado de avance y deudas documentales
 
@@ -503,13 +506,14 @@ Si BioSignal fuera un proyecto real, habría que:
 - Acta, ERS, Alcance, EDT, Diccionario, RTM, Matriz de Riesgos, Adquisiciones, Cambios, Conocimiento, Competencias, Calidad y Evaluaciones.
 - Comunicaciones y Partes Interesadas.
 - Evaluación de planes de mejora: un documento de resultados por cada acción PM-01…PM-06.
+- Enunciado del alcance (EDT 1.1.3), plan para la dirección, reportes de avance y acta de cierre (paquetes EDT 1.1.3 a 1.1.6).
 - Índice del sitio.
 
 ### 15.2. Referenciado pero no publicado como documento autónomo
 
 | Artefacto                      | Dónde se menciona                             | Situación                                                                                                        |
 | :----------------------------- | :-------------------------------------------- | :--------------------------------------------------------------------------------------------------------------- |
-| Plan integrador                | RFC-006; riesgos; calidad                     | Referenciado, sin archivo propio                                                                                 |
+| Plan integrador                | RFC-006; riesgos; calidad                     | Cubierto por `XX-plan-para-la-direccion-del-proyecto.md` (el “plan integrador” es su alias)                      |
 | Registro de tailoring          | RFC-006; borradores de calidad y competencias | Referenciado; este documento cubre parte del contenido                                                           |
 | Matriz RACI                    | 11 Competencias; 12 Calidad                   | Referenciada; no hay archivo RACI                                                                                |
 | Registro de riesgos R-01…R-12  | XX Matriz de Riesgos                          | Referenciado; no está el registro completo                                                                       |
@@ -525,7 +529,7 @@ Si BioSignal fuera un proyecto real, habría que:
 - La **matriz de riesgos** promete un registro R-01…R-12 que no está publicado; sin él, la gestión de riesgos queda incompleta.
 - La **matriz de competencias** se declara catálogo y no RACI; si no existe la RACI, la asignación de responsabilidades queda distribuida entre varios documentos.
 - La **evaluación 360°** ya cuenta con cobertura documentada y evaluación ascendente; queda pendiente repetirla al cierre de la primera fase formal.
-- El **EDT y el diccionario** no tienen un paquete específico para adquisiciones ni para la evaluación de proveedores: el circuito del documento 08 se apoya en `1.1.3` sin desagregarse.
+- El **EDT y el diccionario** no tienen un paquete específico para adquisiciones ni para la evaluación de proveedores: el circuito del documento 08 se apoya en `1.1.4` sin desagregarse.
 
 > Estas brechas no invalidan el trabajo: son tareas de cierre para que la documentación quede coherente con lo que ella misma declara.
 

@@ -1,14 +1,14 @@
 ---
 project: BioSignal
 version: 2
-title: "1.1.4.A Recopilar información sobre el avance"
+title: "1.1.5.A Recopilar información sobre el avance"
 aliases:
-  - "1.1.4.A"
+  - "1.1.5.A"
 ---
 
-> Paquete: [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-4-reportes-de-avance-y-seguimiento/index|1.1.4 Reportes de avance y seguimiento]]
+> Paquete: [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-5-reportes-de-avance-y-seguimiento/index|1.1.5 Reportes de avance y seguimiento]]
 
-- **Código:** 1.1.4.A
+- **Código:** 1.1.5.A
 - **Actividad:** Recopilar información sobre el avance
 
 ## Alcance

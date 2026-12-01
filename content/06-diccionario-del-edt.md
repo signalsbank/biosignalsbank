@@ -1,16 +1,16 @@
 ---
 project: BioSignal
-version: 2.3
-title: "6. Diccionario del EDT"
+version: 2.4
+title: 6. Diccionario del EDT
 aliases:
-  - "Diccionario del EDT"
-  - "6. Diccionario del EDT"
-  - "Diccionario EDT"
+  - Diccionario del EDT
+  - 6. Diccionario del EDT
+  - Diccionario EDT
 ---
 
 > **Método de estimación:** distribución beta (_PERT_): **E = (TO + 4·TM + TP) / 6**, con desvío estándar σ = (TP – TO) / 6. Los valores publicados son la esperanza de cada actividad (nivel de confianza ≈ 50 % por actividad). Cuando el valor es simétrico, coincide con la media simple; se usa la fórmula PERT como método único.
 >
-> **Contenido:** 19 paquetes de trabajo y 66 actividades con ficha individual. Cada paquete tiene un archivo principal con sus características y el desglose de sus actividades.
+> **Contenido:** 20 paquetes de trabajo y 69 actividades con ficha individual. Cada paquete tiene un archivo principal con sus características y el desglose de sus actividades.
 
 ## 1.1 Gestión del Proyecto
 
@@ -18,9 +18,10 @@ aliases:
 | :----- | :-------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------- |
 | 1.1.1  | [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-1-acta-de-constitucion-del-proyecto/index\|Acta de constitución del proyecto]]                         | 3           |
 | 1.1.2  | [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-2-especificacion-de-requisitos-de-software-srs/index\|Especificación de requisitos de software (SRS)]] | 5           |
-| 1.1.3  | [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-3-plan-para-la-direccion-del-proyecto/index\|Plan para la dirección del proyecto]]                     | 3           |
-| 1.1.4  | [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-4-reportes-de-avance-y-seguimiento/index\|Reportes de avance y seguimiento]]                           | 3           |
-| 1.1.5  | [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-5-acta-de-cierre-del-proyecto/index\|Acta de cierre del proyecto]]                                     | 3           |
+| 1.1.3  | [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-3-enunciado-del-alcance-del-proyecto/index\|Enunciado del alcance del proyecto]]                       | 3           |
+| 1.1.4  | [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-4-plan-para-la-direccion-del-proyecto/index\|Plan para la dirección del proyecto]]                     | 3           |
+| 1.1.5  | [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-5-reportes-de-avance-y-seguimiento/index\|Reportes de avance y seguimiento]]                           | 3           |
+| 1.1.6  | [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-6-acta-de-cierre-del-proyecto/index\|Acta de cierre del proyecto]]                                     | 3           |
 
 ## 1.2 Infraestructura y Entorno
 

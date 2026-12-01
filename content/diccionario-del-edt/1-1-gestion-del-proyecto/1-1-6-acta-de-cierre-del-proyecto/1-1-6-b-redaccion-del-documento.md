@@ -1,14 +1,14 @@
 ---
 project: BioSignal
 version: 2
-title: "1.1.5.B Redacción del documento"
+title: "1.1.6.B Redacción del documento"
 aliases:
-  - "1.1.5.B"
+  - "1.1.6.B"
 ---
 
-> Paquete: [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-5-acta-de-cierre-del-proyecto/index|1.1.5 Acta de cierre del proyecto]]
+> Paquete: [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-6-acta-de-cierre-del-proyecto/index|1.1.6 Acta de cierre del proyecto]]
 
-- **Código:** 1.1.5.B
+- **Código:** 1.1.6.B
 - **Actividad:** Redacción del documento
 
 ## Alcance

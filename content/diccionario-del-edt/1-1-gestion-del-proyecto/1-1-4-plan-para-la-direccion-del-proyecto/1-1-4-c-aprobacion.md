@@ -1,14 +1,14 @@
 ---
 project: BioSignal
 version: 2
-title: "1.1.3.C Aprobación"
+title: "1.1.4.C Aprobación"
 aliases:
-  - "1.1.3.C"
+  - "1.1.4.C"
 ---
 
-> Paquete: [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-3-plan-para-la-direccion-del-proyecto/index|1.1.3 Plan para la dirección del proyecto]]
+> Paquete: [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-4-plan-para-la-direccion-del-proyecto/index|1.1.4 Plan para la dirección del proyecto]]
 
-- **Código:** 1.1.3.C
+- **Código:** 1.1.4.C
 - **Actividad:** Aprobación
 
 ## Alcance

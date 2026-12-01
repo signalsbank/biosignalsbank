@@ -1,14 +1,14 @@
 ---
 project: BioSignal
 version: 2
-title: "1.1.4.C Comunicar el estado del proyecto"
+title: "1.1.5.C Comunicar el estado del proyecto"
 aliases:
-  - "1.1.4.C"
+  - "1.1.5.C"
 ---
 
-> Paquete: [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-4-reportes-de-avance-y-seguimiento/index|1.1.4 Reportes de avance y seguimiento]]
+> Paquete: [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-5-reportes-de-avance-y-seguimiento/index|1.1.5 Reportes de avance y seguimiento]]
 
-- **Código:** 1.1.4.C
+- **Código:** 1.1.5.C
 - **Actividad:** Comunicar el estado del proyecto
 
 ## Alcance

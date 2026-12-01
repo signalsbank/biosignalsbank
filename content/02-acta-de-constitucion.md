@@ -1,6 +1,6 @@
 ---
 project: BioSignal
-version: 2
+version: 2.1
 title: 2. Acta de Constitución
 aliases:
   - "Acta de Constitución"
@@ -142,7 +142,7 @@ El proyecto **"BioSignal"** consiste en desarrollar una plataforma web para la c
 **Entregables de Proyecto (EJ):**
 
 1. **EJ-01 — Acta de Constitución** aprobada y versionada.
-2. **EJ-02 — ERS + Matriz de Trazabilidad** aprobadas.
+2. **EJ-02 — Enunciado del alcance, ERS y Matriz de Trazabilidad** aprobados.
 3. **EJ-03 — Repositorios de código** versionados con CI.
 4. **EJ-04 — Reporte consolidado de QA.**
 5. **EJ-05 — Acta de despliegue** en producción.
@@ -214,3 +214,4 @@ El proyecto **"BioSignal"** consiste en desarrollar una plataforma web para la c
 | :------ | :--------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------- | :-------- |
 | v1      | —          | Versión inicial                                                                                                                                            | PM          | Histórico |
 | v2.0    | 29/10/2026 | Nombre canónico BioSignal, objetivos O-01…O-07, scorecard de éxito, entregables EP/EJ, hitos de aceptación H1–H7, presupuesto (caja vs. esfuerzo) y fechas | PM          | Aprobado  |
+| v2.1    | 01/12/2026 | EJ-02 incorpora el Enunciado del alcance (EDT 1.1.3) por RFC-018                                                                                           | PM          | Aprobado  |

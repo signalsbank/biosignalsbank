@@ -1,14 +1,14 @@
 ---
 project: BioSignal
 version: 2
-title: "1.1.5.A Verificar el producto"
+title: "1.1.6.A Verificar el producto"
 aliases:
-  - "1.1.5.A"
+  - "1.1.6.A"
 ---
 
-> Paquete: [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-5-acta-de-cierre-del-proyecto/index|1.1.5 Acta de cierre del proyecto]]
+> Paquete: [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-6-acta-de-cierre-del-proyecto/index|1.1.6 Acta de cierre del proyecto]]
 
-- **Código:** 1.1.5.A
+- **Código:** 1.1.6.A
 - **Actividad:** Verificar el producto
 
 ## Alcance

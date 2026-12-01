@@ -1,12 +1,12 @@
 ---
 project: BioSignal
-version: 1.1
+version: 1.2
 title: Diagrama de Gantt
 aliases:
   - "Diagrama de Gantt"
   - "Cronograma Gantt"
 authors: Mateo Astudillo, Ignacio Ávila
-date: 2026-11-11
+date: 2026-12-01
 ---
 
 # Diagrama de Gantt — BioSignal
@@ -19,19 +19,19 @@ date: 2026-11-11
 - **Duración:** se usa el **tiempo estimado PERT** de cada actividad, convertido a días hábiles como `techo(horas / 8)`. La reserva por riesgo (prevención y contingencia) se controla por separado y no engrosa las barras.
 - **Paralelismo:** el equipo tiene 6 integrantes; actividades de distintas ramas pueden ejecutarse en paralelo. Las dependencias se respetan a nivel de paquete y de contrato de interfaz.
 - **Hitos:** las fechas de H1 a H7 y del cierre se toman del Acta y no se desplazan.
-- **Nivel de detalle:** el diagrama muestra los **19 paquetes** y los hitos; las 66 actividades, su estimación PERT y sus dependencias se consultan en el Diccionario. Duplicar las 66 barras acá vuelve ilegible el gráfico en el ancho de lectura del sitio.
+- **Nivel de detalle:** el diagrama muestra los **20 paquetes** y los hitos; las 69 actividades, su estimación PERT y sus dependencias se consultan en el Diccionario. Duplicar las 69 barras acá vuelve ilegible el gráfico en el ancho de lectura del sitio.
 - **Pantallas anchas:** en pantallas ultrawide este documento amplía la página para aprovechar el ancho; si el diagrama queda chico, el botón de expandir del bloque Mermaid lo abre a pantalla completa con zoom y desplazamiento.
 
 ### 1.1. Fases de referencia
 
-| Fase                                  | Ventana                 | Paquetes principales              |
-| :------------------------------------ | :---------------------- | :-------------------------------- |
-| 1. Iniciación y requisitos            | 02/11 – 01/12/2026      | 1.1.1, 1.1.2, 1.2.1, 1.2.2, 1.2.3 |
-| 2. Seguridad y acceso                 | 30/11 – 18/12/2026      | 1.3.1.1, 1.3.1.2                  |
-| 3. Backend, ingesta y gestión         | 16/12/2026 – 15/01/2027 | 1.3.2.1, 1.3.2.2, 1.3.2.3         |
-| 4. Frontend, consulta y visualización | 08/01 – 29/01/2027      | 1.3.3.1, 1.3.3.2, 1.3.3.3         |
-| 5. QA y despliegue                    | 26/01 – 12/02/2027      | 1.4.1, 1.4.2, 1.5                 |
-| 6. Homologación y cierre              | 11/02 – 15/02/2027      | 1.1.5                             |
+| Fase                                  | Ventana                 | Paquetes principales                     |
+| :------------------------------------ | :---------------------- | :--------------------------------------- |
+| 1. Iniciación y requisitos            | 02/11 – 01/12/2026      | 1.1.1, 1.1.2, 1.1.3, 1.2.1, 1.2.2, 1.2.3 |
+| 2. Seguridad y acceso                 | 30/11 – 18/12/2026      | 1.3.1.1, 1.3.1.2                         |
+| 3. Backend, ingesta y gestión         | 16/12/2026 – 15/01/2027 | 1.3.2.1, 1.3.2.2, 1.3.2.3                |
+| 4. Frontend, consulta y visualización | 08/01 – 29/01/2027      | 1.3.3.1, 1.3.3.2, 1.3.3.3                |
+| 5. QA y despliegue                    | 26/01 – 12/02/2027      | 1.4.1, 1.4.2, 1.5                        |
+| 6. Homologación y cierre              | 11/02 – 15/02/2027      | 1.1.6                                    |
 
 > Las fases 3 y 4 se solapan deliberadamente: el backend de ingesta se estabiliza mientras comienza la construcción del buscador y del visor. Las fases 4 y 5 también se solapan para llegar a H5 y H6 sin comprimir la UAT.
 
@@ -52,9 +52,10 @@ gantt
     section Gestión del proyecto
     1.1.1 Acta de constitución :a111, 2026-11-02, 2026-11-04
     1.1.2 Especificación de requisitos :a112, 2026-11-05, 2026-11-12
-    1.1.3 Plan para la dirección :a113, 2026-11-13, 2026-11-17
-    1.1.4 Reportes de avance :active, a114, 2026-11-13, 2027-02-12
-    1.1.5 Acta de cierre :a115, 2027-02-11, 2027-02-15
+    1.1.3 Enunciado del alcance :a1130, 2026-11-09, 2026-11-11
+    1.1.4 Plan para la dirección :a114, 2026-11-13, 2026-11-17
+    1.1.5 Reportes de avance :active, a115, 2026-11-13, 2027-02-12
+    1.1.6 Acta de cierre :a116, 2027-02-11, 2027-02-15
 
     section Infraestructura y entorno
     1.2.1 Servidores y base de datos :a121, 2026-11-12, 2026-11-19
@@ -91,14 +92,14 @@ gantt
     Cierre del proyecto :milestone, m8, 2027-02-15, 0d
 ```
 
-> `1.1.4` es recurrente (quincenal) y se dibuja como barra continua: no implica dedicación exclusiva. Los solapamientos entre paquetes son deliberados y corresponden a las fases 3–4 y 4–5.
+> `1.1.5` es recurrente (quincenal) y se dibuja como barra continua: no implica dedicación exclusiva. Los solapamientos entre paquetes son deliberados y corresponden a las fases 3–4 y 4–5.
 
 ### 2.1. Lectura del diagrama
 
-- El diagrama es **ejecutivo**: muestra los 19 paquetes y los hitos, no las 66 actividades. Las actividades, su estimación PERT y sus dependencias se consultan en el [[06-diccionario-del-edt|Diccionario del EDT (06)]], que es la fuente de detalle.
-- Un Gantt con 66 barras dentro del ancho de lectura del sitio vuelve ilegibles las etiquetas; por eso el detalle por actividad no se duplica acá.
+- El diagrama es **ejecutivo**: muestra los 20 paquetes y los hitos, no las 69 actividades. Las actividades, su estimación PERT y sus dependencias se consultan en el [[06-diccionario-del-edt|Diccionario del EDT (06)]], que es la fuente de detalle.
+- Un Gantt con 69 barras dentro del ancho de lectura del sitio vuelve ilegibles las etiquetas; por eso el detalle por actividad no se duplica acá.
 - Los **hitos** se muestran con rombo y no consumen duración.
-- La actividad **1.1.4 Reportes de avance** se representa como barra continua porque es recurrente cada dos semanas; no implica dedicación exclusiva.
+- La actividad **1.1.5 Reportes de avance** se representa como barra continua porque es recurrente cada dos semanas; no implica dedicación exclusiva.
 - Las actividades de **1.3.3** se solapan sobre contratos de API ya acordados. El cierre funcional de la rama se valida contra **1.3.3.1.C** y **1.3.3.2.D**.
 - La cadena crítica no se colorea en el diagrama para no saturar la vista; se detalla en la sección 3.
 
@@ -122,7 +123,7 @@ La cadena crítica planificada es la siguiente. Si una actividad de esta lista s
 | 12    | 1.4.1 Pruebas unitarias              | 26/01/2027 | 29/01/2027 | H6            |
 | 13    | 1.4.2 Integración y aceptación       | 01/02/2027 | 05/02/2027 | H6            |
 | 14    | 1.5 Despliegue en producción         | 08/02/2027 | 12/02/2027 | H7            |
-| 15    | 1.1.5 Acta de cierre                 | 11/02/2027 | 15/02/2027 | H7 / Cierre   |
+| 15    | 1.1.6 Acta de cierre                 | 11/02/2027 | 15/02/2027 | H7 / Cierre   |
 
 > **Holgura principal:** 1.2.3 Dataset semilla y 1.3.2.3 Baja lógica no están en la cadena crítica y tienen margen antes de H4. En cambio, 1.3.3.1, 1.3.3.2 y 1.3.3.3 convergen en H5 y no tienen holgura: un retraso en cualquiera de ellas mueve el hito.
 

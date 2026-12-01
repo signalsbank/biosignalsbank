@@ -1,14 +1,14 @@
 ---
 project: BioSignal
 version: 2
-title: "1.1.3.A Reunión con Equipo de Dirección del Proyecto"
+title: "1.1.4.A Reunión con Equipo de Dirección del Proyecto"
 aliases:
-  - "1.1.3.A"
+  - "1.1.4.A"
 ---
 
-> Paquete: [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-3-plan-para-la-direccion-del-proyecto/index|1.1.3 Plan para la dirección del proyecto]]
+> Paquete: [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-4-plan-para-la-direccion-del-proyecto/index|1.1.4 Plan para la dirección del proyecto]]
 
-- **Código:** 1.1.3.A
+- **Código:** 1.1.4.A
 - **Actividad:** Reunión con Equipo de Dirección del Proyecto
 
 ## Alcance

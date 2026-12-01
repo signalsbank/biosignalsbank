@@ -1,14 +1,14 @@
 ---
 project: BioSignal
 version: 2
-title: "1.1.3.B Elaboración del documento de planificación"
+title: "1.1.4.B Elaboración del documento de planificación"
 aliases:
-  - "1.1.3.B"
+  - "1.1.4.B"
 ---
 
-> Paquete: [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-3-plan-para-la-direccion-del-proyecto/index|1.1.3 Plan para la dirección del proyecto]]
+> Paquete: [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-4-plan-para-la-direccion-del-proyecto/index|1.1.4 Plan para la dirección del proyecto]]
 
-- **Código:** 1.1.3.B
+- **Código:** 1.1.4.B
 - **Actividad:** Elaboración del documento de planificación
 
 ## Alcance

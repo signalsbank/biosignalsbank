@@ -1,6 +1,6 @@
 ---
 project: BioSignal
-version: 2
+version: 3
 title: 5. Estructura de Desglose de Trabajo
 aliases:
   - "Estructura de Desglose de Trabajo"
@@ -13,9 +13,10 @@ aliases:
     1.1 Gestión del Proyecto
         1.1.1 Acta de constitución del proyecto
         1.1.2 Especificación de requisitos de software
-        1.1.3 Plan para la dirección del proyecto
-        1.1.4 Reportes de avance y seguimiento
-        1.1.5 Acta de cierre del proyecto
+        1.1.3 Enunciado del alcance del proyecto
+        1.1.4 Plan para la dirección del proyecto
+        1.1.5 Reportes de avance y seguimiento
+        1.1.6 Acta de cierre del proyecto
     1.2 Infraestructura y Entorno
         1.2.1 Servidores y base de datos configurados
         1.2.2 Entornos de desarrollo y pruebas
@@ -52,9 +53,10 @@ flowchart LR
     %% Nivel 1.1.x
     N1_1 --> N1_1_1["1.1.1 Acta de constitución del proyecto"]
     N1_1 --> N1_1_2["1.1.2 Especificación de requisitos de software"]
-    N1_1 --> N1_1_3["1.1.3 Plan para la dirección del proyecto"]
-    N1_1 --> N1_1_4["1.1.4 Reportes de avance y seguimiento"]
-    N1_1 --> N1_1_5["1.1.5 Acta de cierre del proyecto"]
+    N1_1 --> N1_1_3["1.1.3 Enunciado del alcance del proyecto"]
+    N1_1 --> N1_1_4["1.1.4 Plan para la dirección del proyecto"]
+    N1_1 --> N1_1_5["1.1.5 Reportes de avance y seguimiento"]
+    N1_1 --> N1_1_6["1.1.6 Acta de cierre del proyecto"]
 
     %% Nivel 1.2.x
     N1_2 --> N1_2_1["1.2.1 Servidores y base de datos configurados"]

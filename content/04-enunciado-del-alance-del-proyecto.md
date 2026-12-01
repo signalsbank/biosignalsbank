@@ -1,6 +1,6 @@
 ---
 project: BioSignal
-version: 2
+version: 2.1
 title: 4. Enunciado del Alcance del Proyecto
 aliases:
   - "Enunciado del Alcance del Proyecto"
@@ -108,7 +108,7 @@ Abarca todo el trabajo técnico, de integración y de calidad necesario para con
 ### 3.2. Entregables del Proyecto (Gestión, Calidad y Cierre)
 
 - **EJ-01: Acta de Constitución del Proyecto:** Documento formal de inicio debidamente aprobado y firmado.
-- **EJ-02: Documento de Especificación de Requisitos y Matriz de Trazabilidad:** Documento de requisitos aprobado por las partes.
+- **EJ-02: Enunciado del Alcance, Especificación de Requisitos y Matriz de Trazabilidad:** Documento de alcance y requisitos aprobado por las partes, con exclusiones y criterios de aceptación.
 - **EJ-03: Repositorios de Código Fuente:** Código fuente versionado en Git (frontend y backend) con los scripts necesarios para la compilación y ejecución de la aplicación.
 - **EJ-04: Reporte Consolidado de Aseguramiento de la Calidad (QA):** Informes y evidencias de pruebas de estrés (100 usuarios), telemetría de tiempos de respuesta, pruebas _cross-browser_ y auditoría forense de cabeceras EDF sanitizadas.
 - **EJ-05: Acta de Despliegue Operativo:** Constancia técnica de instalación y puesta en marcha exitosa en los servidores institucionales de la UNViMe.
@@ -173,3 +173,4 @@ Abarca todo el trabajo técnico, de integración y de calidad necesario para con
 | :------ | :--------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :---------- | :-------- |
 | v1      | —          | Versión inicial                                                                                                                                                                                                                                         | PM          | Histórico |
 | v2.0    | 29/10/2026 | Alineación con línea base Opción A; sanitización ampliada a TALs/metadatos; señal demo sintética/anonimizada; aceptación separada de beneficios (B-02/B-03); supuestos con dueño y fecha; exclusiones (credenciales, calibradores, export CSV/JSON/MAT) | PM          | Aprobado  |
+| v2.1    | 01/12/2026 | EJ-02 incorpora este Enunciado del alcance (EDT 1.1.3) por RFC-018                                                                                                                                                                                      | PM          | Aprobado  |

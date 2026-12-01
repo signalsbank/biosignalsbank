@@ -1,14 +1,14 @@
 ---
 project: BioSignal
 version: 2
-title: "1.1.5.C Aprobación"
+title: "1.1.6.C Aprobación"
 aliases:
-  - "1.1.5.C"
+  - "1.1.6.C"
 ---
 
-> Paquete: [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-5-acta-de-cierre-del-proyecto/index|1.1.5 Acta de cierre del proyecto]]
+> Paquete: [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-6-acta-de-cierre-del-proyecto/index|1.1.6 Acta de cierre del proyecto]]
 
-- **Código:** 1.1.5.C
+- **Código:** 1.1.6.C
 - **Actividad:** Aprobación
 
 ## Alcance

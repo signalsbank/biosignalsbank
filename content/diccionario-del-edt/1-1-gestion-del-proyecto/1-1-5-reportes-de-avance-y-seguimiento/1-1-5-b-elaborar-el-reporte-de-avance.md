@@ -1,14 +1,14 @@
 ---
 project: BioSignal
 version: 2
-title: "1.1.4.B Elaborar el reporte de avance"
+title: "1.1.5.B Elaborar el reporte de avance"
 aliases:
-  - "1.1.4.B"
+  - "1.1.5.B"
 ---
 
-> Paquete: [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-4-reportes-de-avance-y-seguimiento/index|1.1.4 Reportes de avance y seguimiento]]
+> Paquete: [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-5-reportes-de-avance-y-seguimiento/index|1.1.5 Reportes de avance y seguimiento]]
 
-- **Código:** 1.1.4.B
+- **Código:** 1.1.5.B
 - **Actividad:** Elaborar el reporte de avance
 
 ## Alcance
