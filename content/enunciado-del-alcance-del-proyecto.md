@@ -1,11 +1,10 @@
 ---
 project: BioSignal
-version: 2.1
-title: 4. Enunciado del Alcance del Proyecto
+version: 2.2
+title: Enunciado del Alcance del Proyecto
 aliases:
-  - "Enunciado del Alcance del Proyecto"
-  - "Enunciado del Alcance"
-  - "Alcance"
+  - Enunciado del Alcance
+  - Alcance
 ---
 
 # Enunciado del Alcance del Proyecto
@@ -98,7 +97,7 @@ Abarca todo el trabajo técnico, de integración y de calidad necesario para con
 
 ### 3.1. Entregables del Producto (Software)
 
-- **EP-01: Módulo de Autenticación y Autorización:** Componente RBAC configurado para Administrador y Consultor, con revocación de sesión a los 30 minutos de inactividad.
+- **EP-01: Módulo de Autenticación y Autorización:** Componente RBAC configurado para Administrador y Consultor; expiración de la sesión del **Administrador** a los 30 minutos de inactividad (RF-02 y RNF-15) y bloqueo de la cuenta tras 5 intentos fallidos.
 - **EP-02: Módulo de Ingesta, Validación y Gestión de Señales:** Backend para carga, parseo de cabecera EDF/EDF+, sanitización definitiva de datos personales y confirmación de baja lógica con trazabilidad.
 - **EP-03: Visualizador Web Interactivo de Bioseñales:** Interfaz de usuario con renderizado fluido a ≥ 30 FPS, paneo temporal, zoom bidireccional, ajuste de escalas diagnósticas y selector interactivo de canales.
 - **EP-04: Módulo de Acceso Público y Enlace Institucional:** Vista de acceso libre con señal interactiva de prueba y banners de vinculación al portal de admisiones de la UNViMe.
@@ -139,12 +138,12 @@ Abarca todo el trabajo técnico, de integración y de calidad necesario para con
 
 ## 5. Supuestos del Proyecto
 
-| #   | Supuesto                                                                                                                                                                                                                        | Dueño                       | Válido hasta / Condición de validación                                                                                | Riesgo vinculado                                                                          |
-| :-- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :-------------------------- | :-------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------- |
-| 1   | La Dirección de Informática/TIC de la UNViMe garantizará a tiempo el aprovisionamiento del servidor, las credenciales de administración, el subdominio (`*.unvime.edu.ar`) y un mínimo de 100 GB de almacenamiento persistente. | Infra (Eber Chiecher)       | Credenciales disponibles al 30/11/2026                                                                                | Sin credenciales al 30/11 → escalar a Sponsor                                             |
-| 2   | El Grupo de Bioingeniería (GAB) facilitará oportunamente los registros EDF necesarios para conformar el Dataset Semilla con el respaldo ético correspondiente.                                                                  | PM                          | ≥ 10 EDF al 15/12/2026                                                                                                | R1: si no, usar PhysioNet/sintéticos                                                      |
-| 3   | El diseño de la interfaz gráfica resultará suficientemente intuitivo y autoexplicativo, permitiendo la operación directa de los usuarios sin necesidad de soporte documental o entrenamiento presencial.                        | Frontend/UX (Rocío Pereyra) | Prueba de piloto en UAT (Hito [[02-acta-de-constitucion#10. Cronograma de Hitos de Aceptación\|H6]])                  | Retraba Usabilidad si falla                                                               |
-| 4   | Los usuarios finales contarán con conexión a Internet y navegadores actualizados compatibles con HTML5 Canvas / WebGL.                                                                                                          | QA                          | Verificación en matriz cross-browser ([[03-especificacion-de-requisitos#4.3. Compatibilidad y Portabilidad\|RNF-07]]) | [[03-especificacion-de-requisitos#4.3. Compatibilidad y Portabilidad\|RNF-07]] test cubre |
+| #   | Supuesto                                                                                                                                                                                                                        | Dueño                       | Válido hasta / Condición de validación                                                                             | Riesgo vinculado                                                                       |
+| :-- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :-------------------------- | :----------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------- |
+| 1   | La Dirección de Informática/TIC de la UNViMe garantizará a tiempo el aprovisionamiento del servidor, las credenciales de administración, el subdominio (`*.unvime.edu.ar`) y un mínimo de 100 GB de almacenamiento persistente. | Infra (Eber Chiecher)       | Credenciales disponibles al 30/11/2026                                                                             | Sin credenciales al 30/11 → escalar a Sponsor                                          |
+| 2   | El Grupo de Bioingeniería (GAB) facilitará oportunamente los registros EDF necesarios para conformar el Dataset Semilla con el respaldo ético correspondiente.                                                                  | PM                          | ≥ 10 EDF al 15/12/2026                                                                                             | R1: si no, usar PhysioNet/sintéticos                                                   |
+| 3   | El diseño de la interfaz gráfica resultará suficientemente intuitivo y autoexplicativo, permitiendo la operación directa de los usuarios sin necesidad de soporte documental o entrenamiento presencial.                        | Frontend/UX (Rocío Pereyra) | Prueba de piloto en UAT (Hito [[acta-de-constitucion#10. Cronograma de Hitos de Aceptación\|H6]])                  | Retraba Usabilidad si falla                                                            |
+| 4   | Los usuarios finales contarán con conexión a Internet y navegadores actualizados compatibles con HTML5 Canvas / WebGL.                                                                                                          | QA                          | Verificación en matriz cross-browser ([[especificacion-de-requisitos#4.3. Compatibilidad y Portabilidad\|RNF-07]]) | [[especificacion-de-requisitos#4.3. Compatibilidad y Portabilidad\|RNF-07]] test cubre |
 
 ## 6. Exclusiones del Proyecto (_Out of Scope_)
 
@@ -163,7 +162,7 @@ Abarca todo el trabajo técnico, de integración y de calidad necesario para con
 ## 7. Restricciones del Proyecto
 
 - **Cronograma Comprometido (Fecha Límite):** La fecha límite inamovible de homologación, despliegue productivo y firma del Acta de Cierre es el **15 de febrero de 2027**, permitiendo la disponibilidad operativa para el ciclo lectivo 2027. **Línea base aprobada (Opción A):** inicio 02/11/2026, 15 semanas, alcance MVP (ver Acta, Sección 10).
-- **Costo de Licenciamiento e Infraestructura:** El despliegue se efectuará exclusivamente sobre la infraestructura provista por la UNViMe (garantizando soberanía total sobre los datos), con un presupuesto asignado para licencias de terceros o software comercial estrictamente de **$0 USD** de desembolso de caja (moneda declarada); el costo interno de esfuerzo del equipo se controla en ARS según el [[06-diccionario-del-edt|Diccionario del EDT]] (260–360 h).
+- **Costo de Licenciamiento e Infraestructura:** El despliegue se efectuará exclusivamente sobre la infraestructura provista por la UNViMe (garantizando soberanía total sobre los datos), con un presupuesto asignado para licencias de terceros o software comercial estrictamente de **$0 USD** de desembolso de caja (moneda declarada); el costo interno de esfuerzo del equipo se controla en ARS según el [[diccionario-del-edt|Diccionario del EDT]] (260–360 h).
 - **Marco Legal y Ético:** Cumplimiento imperativo de la **Ley Nacional N° 25.326** (Protección de los Datos Personales) para garantizar la imposibilidad de reidentificación de pacientes, y exigencia de convenios y avales bioéticos para las señales provenientes de centros hospitalarios.
 - **Restricción de Cliente:** El acceso a la plataforma debe operar íntegramente a través de estándares web nativos, sin requerir descargas adicionales, plugins ni extensiones locales por parte de los usuarios finales.
 
@@ -174,3 +173,4 @@ Abarca todo el trabajo técnico, de integración y de calidad necesario para con
 | v1      | —          | Versión inicial                                                                                                                                                                                                                                         | PM          | Histórico |
 | v2.0    | 29/10/2026 | Alineación con línea base Opción A; sanitización ampliada a TALs/metadatos; señal demo sintética/anonimizada; aceptación separada de beneficios (B-02/B-03); supuestos con dueño y fecha; exclusiones (credenciales, calibradores, export CSV/JSON/MAT) | PM          | Aprobado  |
 | v2.1    | 01/12/2026 | EJ-02 incorpora este Enunciado del alcance (EDT 1.1.3) por RFC-018                                                                                                                                                                                      | PM          | Aprobado  |
+| v2.2    | 02/12/2026 | Aclaración de EP-01: expiración de sesión por inactividad a 30 minutos sólo para el Administrador (RF-02/RNF-15), sin cambios de alcance, plazo, costo ni umbrales; tramitada por RFC-019 (pendiente CCB)                                               | PM + APM    | Propuesto |

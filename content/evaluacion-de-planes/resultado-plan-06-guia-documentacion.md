@@ -12,7 +12,7 @@ date: 2027-01-31
 
 # Resultados PM-06 — Guía de documentación (equipo)
 
-> **Plan evaluado:** [[11-matriz-de-competencias#Plan de Mejora de Competencias|PM-06]] · **Tipo:** Formación interna · **Responsable:** APM · **Plazo:** 31/12/2026 · **Evaluación:** 31/01/2027
+> **Plan evaluado:** [[matriz-de-competencias#Plan de Mejora de Competencias|PM-06]] · **Tipo:** Formación interna · **Responsable:** APM · **Plazo:** 31/12/2026 · **Evaluación:** 31/01/2027
 
 ## 1. Brecha y acción
 
@@ -73,7 +73,7 @@ El desvío fue de plazo, no de costo.
 
 ## 8. Trazabilidad
 
-- Plan: [[11-matriz-de-competencias#Plan de Mejora de Competencias|Documento 11 — Plan de Mejora de Competencias]]
-- Línea base: [[13-evaluaciones-de-desempeño|Documento 13 — Evaluaciones de desempeño]]
-- Conocimiento: [[10-gestion-de-conocimiento|Documento 10 — Gestión del Conocimiento]]
+- Plan: [[matriz-de-competencias#Plan de Mejora de Competencias|Documento 11 — Plan de Mejora de Competencias]]
+- Línea base: [[evaluaciones-de-desempeño|Documento 13 — Evaluaciones de desempeño]]
+- Conocimiento: [[gestion-de-conocimiento|Documento 10 — Gestión del Conocimiento]]
 - Tablero: [[evaluacion-de-planes/index|Evaluación de Planes de Mejora]]

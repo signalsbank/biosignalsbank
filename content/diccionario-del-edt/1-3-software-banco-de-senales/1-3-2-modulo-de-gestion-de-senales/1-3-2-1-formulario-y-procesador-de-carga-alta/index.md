@@ -6,7 +6,7 @@ aliases:
   - "1.3.2.1"
 ---
 
-> [[06-diccionario-del-edt|Índice del Diccionario del EDT]] · Sección: 1.3 Software: Banco de Señales · Módulo: 1.3.2 Módulo de gestión de señales
+> [[diccionario-del-edt|Índice del Diccionario del EDT]] · Sección: 1.3 Software: Banco de Señales · Módulo: 1.3.2 Módulo de gestión de señales
 
 - **Código:** 1.3.2.1
 - **Denominación:** Formulario y procesador de carga (alta)
@@ -23,6 +23,6 @@ aliases:
 | [[diccionario-del-edt/1-3-software-banco-de-senales/1-3-2-modulo-de-gestion-de-senales/1-3-2-1-formulario-y-procesador-de-carga-alta/1-3-2-1-c-funcionalidad-de-subida\|1.3.2.1.C]]   | Funcionalidad de subida   |            40 h |    $580.000 |
 | [[diccionario-del-edt/1-3-software-banco-de-senales/1-3-2-modulo-de-gestion-de-senales/1-3-2-1-formulario-y-procesador-de-carga-alta/1-3-2-1-d-funcionalidad-de-registro\|1.3.2.1.D]] | Funcionalidad de registro |            30 h |    $400.000 |
 
-- **Fechas:** Semanas 7 a 9 (Hito [[02-acta-de-constitucion#10. Cronograma de Hitos de Aceptación|H4]] — Ingesta y sanitización, 15/01/2027).
-- **Criterios de aceptación:** Ingesta exitosa de archivos EDF/EDF+ de **menos de 50 MB en ≤ 30 segundos** ([[03-especificacion-de-requisitos#4.1. Eficiencia de Desempeño|RNF-04]]), con lectura por streaming, lectura correcta de cabecera y canales.
+- **Fechas:** Semanas 7 a 9 (Hito [[acta-de-constitucion#10. Cronograma de Hitos de Aceptación|H4]] — Ingesta y sanitización, 15/01/2027).
+- **Criterios de aceptación:** Ingesta exitosa de archivos EDF/EDF+ de **menos de 50 MB en ≤ 30 segundos** ([[especificacion-de-requisitos#4.1. Eficiencia de Desempeño|RNF-04]]), con lectura por streaming, lectura correcta de cabecera y canales.
 - **Supuestos:** Los usuarios proporcionan archivos conformes a especificaciones estándar de señales biomédicas.

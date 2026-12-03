@@ -4,7 +4,7 @@ version: 2
 title: "1.4 Aseguramiento de Calidad"
 ---
 
-> Sección del [[06-diccionario-del-edt|Diccionario del EDT]].
+> Sección del [[diccionario-del-edt|Diccionario del EDT]].
 
 ## Paquetes de trabajo
 

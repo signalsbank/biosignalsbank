@@ -1,9 +1,8 @@
 ---
 project: BioSignal
 version: 2.4
-title: 6. Diccionario del EDT
+title: Diccionario del EDT
 aliases:
-  - Diccionario del EDT
   - 6. Diccionario del EDT
   - Diccionario EDT
 ---

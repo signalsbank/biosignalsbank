@@ -12,7 +12,7 @@ date: 2027-02-12
 
 # Resultados PM-04 — Informes de riesgos (PM)
 
-> **Plan evaluado:** [[11-matriz-de-competencias#Plan de Mejora de Competencias|PM-04]] · **Tipo:** Tutoría · **Responsable:** PM + APM · **Plazo:** 30/11/2026 · **Evaluación:** 31/01/2027 y reevaluación 12/02/2027
+> **Plan evaluado:** [[matriz-de-competencias#Plan de Mejora de Competencias|PM-04]] · **Tipo:** Tutoría · **Responsable:** PM + APM · **Plazo:** 30/11/2026 · **Evaluación:** 31/01/2027 y reevaluación 12/02/2027
 
 ## 1. Brecha y acción
 
@@ -25,11 +25,11 @@ date: 2027-02-12
 
 ## 2. Línea base
 
-| Métrica                                  | Línea base | Fuente                                                                   |
-| :--------------------------------------- | :--------- | :----------------------------------------------------------------------- |
-| Riesgos del informe de octubre con dueño | 4 de 10    | Informe de riesgos, octubre 2026                                         |
-| Dependencias identificadas en el informe | 0          | Ibídem                                                                   |
-| Promedio 360° del PM                     | 4,33       | [[13-evaluaciones-de-desempeño\|Evaluación 360° preliminar]], 23/10/2026 |
+| Métrica                                  | Línea base | Fuente                                                                |
+| :--------------------------------------- | :--------- | :-------------------------------------------------------------------- |
+| Riesgos del informe de octubre con dueño | 4 de 10    | Informe de riesgos, octubre 2026                                      |
+| Dependencias identificadas en el informe | 0          | Ibídem                                                                |
+| Promedio 360° del PM                     | 4,33       | [[evaluaciones-de-desempeño\|Evaluación 360° preliminar]], 23/10/2026 |
 
 ## 3. Acciones ejecutadas
 
@@ -77,7 +77,7 @@ Las 2 h adicionales corresponden al ajuste del 01/02. La desviación del plan es
 
 ## 8. Trazabilidad
 
-- Plan: [[11-matriz-de-competencias#Plan de Mejora de Competencias|Documento 11 — Plan de Mejora de Competencias]]
-- Línea base: [[13-evaluaciones-de-desempeño|Documento 13 — Evaluaciones de desempeño]]
+- Plan: [[matriz-de-competencias#Plan de Mejora de Competencias|Documento 11 — Plan de Mejora de Competencias]]
+- Línea base: [[evaluaciones-de-desempeño|Documento 13 — Evaluaciones de desempeño]]
 - Ficha: [[evaluaciones-de-desempeno/ficha-integral-mateo-astudillo|Ficha integral de Mateo Astudillo]]
 - Tablero: [[evaluacion-de-planes/index|Evaluación de Planes de Mejora]]

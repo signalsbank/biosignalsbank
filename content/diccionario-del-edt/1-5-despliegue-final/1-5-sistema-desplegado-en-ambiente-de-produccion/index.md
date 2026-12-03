@@ -6,7 +6,7 @@ aliases:
   - "1.5"
 ---
 
-> [[06-diccionario-del-edt|Índice del Diccionario del EDT]] · Sección: 1.5 Despliegue Final
+> [[diccionario-del-edt|Índice del Diccionario del EDT]] · Sección: 1.5 Despliegue Final
 
 - **Código:** 1.5
 - **Denominación:** Sistema desplegado en ambiente de producción
@@ -23,6 +23,6 @@ aliases:
 | [[diccionario-del-edt/1-5-despliegue-final/1-5-sistema-desplegado-en-ambiente-de-produccion/1-5-c-pruebas-de-humo-y-pase-a-produccion\|1.5.C]]           | Pruebas de humo y pase a producción            |             8 h |    $140.000 |
 | [[diccionario-del-edt/1-5-despliegue-final/1-5-sistema-desplegado-en-ambiente-de-produccion/1-5-d-elaboracion-del-acta-de-despliegue\|1.5.D]]            | Elaboración del acta de despliegue             |             6 h |     $90.000 |
 
-- **Fechas:** Semanas 14 a 15 (Hito [[02-acta-de-constitucion#10. Cronograma de Hitos de Aceptación|H7]] — Puesta en Producción, 12/02/2027).
+- **Fechas:** Semanas 14 a 15 (Hito [[acta-de-constitucion#10. Cronograma de Hitos de Aceptación|H7]] — Puesta en Producción, 12/02/2027).
 - **Criterios de aceptación:** Sistema 100% accesible vía web pública/institucional, tiempo de disponibilidad inicial de 99.9%, sin errores en logs y prueba de humo superada al 100%.
 - **Supuestos:** Disponibilidad de la ventana de mantenimiento y red sin bloqueos perimetrales.

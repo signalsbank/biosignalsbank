@@ -6,7 +6,7 @@ aliases:
   - "1.1.3"
 ---
 
-> [[06-diccionario-del-edt|Índice del Diccionario del EDT]] · Sección: 1.1 Gestión del Proyecto
+> [[diccionario-del-edt|Índice del Diccionario del EDT]] · Sección: 1.1 Gestión del Proyecto
 
 - **Código:** 1.1.3
 - **Denominación:** Enunciado del alcance del proyecto
@@ -14,7 +14,7 @@ aliases:
 - **Descripción:** Consolida el alcance del producto y del proyecto a partir del Acta y de la ERS: características del producto, entregables EP/EJ, criterios de aceptación medibles, exclusiones, supuestos y restricciones.
 - **Prerequisitos:** 1.1.1 Acta de constitución y 1.1.2 Especificación de requisitos.
 
-> **Documento asociado:** [[04-enunciado-del-alance-del-proyecto|Enunciado del Alcance del Proyecto (04)]].
+> **Documento asociado:** [[enunciado-del-alcance-del-proyecto|Enunciado del Alcance del Proyecto (04)]].
 
 ## Actividades
 

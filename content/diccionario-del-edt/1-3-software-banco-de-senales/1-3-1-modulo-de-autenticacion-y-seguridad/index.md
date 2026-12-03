@@ -4,7 +4,7 @@ version: 2
 title: "1.3.1 Módulo de autenticación y seguridad"
 ---
 
-> Sección del [[06-diccionario-del-edt|Diccionario del EDT]].
+> Sección del [[diccionario-del-edt|Diccionario del EDT]].
 
 ## Paquetes de trabajo
 

@@ -6,7 +6,7 @@ aliases:
   - "1.1.1"
 ---
 
-> [[06-diccionario-del-edt|Índice del Diccionario del EDT]] · Sección: 1.1 Gestión del Proyecto
+> [[diccionario-del-edt|Índice del Diccionario del EDT]] · Sección: 1.1 Gestión del Proyecto
 
 - **Código:** 1.1.1
 - **Denominación:** Acta de constitución del proyecto
@@ -22,6 +22,6 @@ aliases:
 | [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-1-acta-de-constitucion-del-proyecto/1-1-1-b-redaccion-del-documento\|1.1.1.B]]          | Redacción del documento          |              6h | **$90.000** |
 | [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-1-acta-de-constitucion-del-proyecto/1-1-1-c-negociacion-y-aprobacion\|1.1.1.C]]         | Negociación y aprobación         |              2h | **$45.000** |
 
-- **Fechas:** Semana 1 (Hito [[02-acta-de-constitucion#10. Cronograma de Hitos de Aceptación|H1]] — Acta aprobada, 02/11/2026).
+- **Fechas:** Semana 1 (Hito [[acta-de-constitucion#10. Cronograma de Hitos de Aceptación|H1]] — Acta aprobada, 02/11/2026).
 - **Criterios de aceptación:** Documento firmado formalmente por el patrocinador con objetivos SMART y presupuesto base ratificado.
 - **Supuestos:** Disponibilidad oportuna de la directiva para revisiones y firmas.

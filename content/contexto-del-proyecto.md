@@ -1,12 +1,12 @@
 ---
 project: BioSignal
-version: 1.2
-title: 0. Contexto del Proyecto
+version: 1.4
+title: Contexto del Proyecto
 aliases:
   - Contexto del Proyecto
   - Contexto BioSignal
 authors: Mateo Astudillo, Ignacio Ávila
-date: 2026-12-01
+date: 2026-12-02
 ---
 
 # Contexto del Proyecto — BioSignal
@@ -121,15 +121,15 @@ Quedan **fuera** del alcance:
 
 ### 4.5. Restricciones y supuestos clave
 
-| Tipo         | Detalle                                                                     |
-| :----------- | :-------------------------------------------------------------------------- |
-| **Tiempo**   | Fecha límite inamovible: 15/02/2027                                         |
-| **Costo**    | $0 USD de caja; infraestructura institucional o capas gratuitas             |
-| **Técnica**  | Solo EDF/EDF+; navegadores modernos sin plugins                             |
-| **Legal**    | Ley 25.326; anonimización irreversible; convenios y avales éticos           |
-| **Supuesto** | La Dirección TIC provee servidor, subdominio `*.unvime.edu.ar` y 100 GB     |
-| **Supuesto** | El GAB entrega EDF anonimizados; si no, se usan PhysioNet o sintéticos (R1) |
-| **Supuesto** | Los usuarios tienen internet y navegadores compatibles con Canvas/WebGL     |
+| Tipo         | Detalle                                                                       |
+| :----------- | :---------------------------------------------------------------------------- |
+| **Tiempo**   | Fecha límite inamovible: 15/02/2027                                           |
+| **Costo**    | $0 USD de caja; infraestructura institucional o capas gratuitas               |
+| **Técnica**  | Solo EDF/EDF+; navegadores modernos sin plugins                               |
+| **Legal**    | Ley 25.326; anonimización irreversible; convenios y avales éticos             |
+| **Supuesto** | La Dirección TIC provee servidor, subdominio `*.unvime.edu.ar` y 100 GB       |
+| **Supuesto** | El GAB entrega EDF anonimizados; si no, se usan PhysioNet o sintéticos (R-01) |
+| **Supuesto** | Los usuarios tienen internet y navegadores compatibles con Canvas/WebGL       |
 
 ## 5. Objetivos y criterios de éxito
 
@@ -203,23 +203,23 @@ Quedan **fuera** del alcance:
 
 ### 8.3. Requisitos no funcionales críticos
 
-| ID         | Requisito                        | Umbral                                          |
-| :--------- | :------------------------------- | :---------------------------------------------- |
-| **RNF-01** | Concurrencia                     | 100 usuarios sin degradación                    |
-| **RNF-02** | Tiempo al primer segmento (TTIS) | ≤ 2,5 s en red ≥ 10 Mbps                        |
-| **RNF-03** | Fluidez                          | ≥ 30 FPS en paneo/zoom                          |
-| **RNF-04** | Ingesta                          | ≤ 30 s para EDF < 50 MB                         |
-| **RNF-05** | Privacidad                       | Ley 25.326; 0 % PII residual                    |
-| **RNF-06** | Cifrado                          | HTTPS/TLS 1.3                                   |
-| **RNF-07** | Navegadores                      | 2 últimas versiones de Chromium, Gecko y WebKit |
-| **RNF-08** | Responsive                       | 32 canales en desktop; 1–2 en móvil             |
-| **RNF-09** | Usabilidad                       | “Buscar–abrir–configurar” < 5 min               |
-| **RNF-10** | Disponibilidad                   | ≥ 99,9 % mensual                                |
-| **RNF-11** | Backup                           | Diario; RTO ≤ 4 h; RPO ≤ 24 h                   |
-| **RNF-12** | Accesibilidad                    | WCAG 2.1 AA                                     |
-| **RNF-13** | Auditoría                        | 100 % de altas, bajas, ediciones y descargas    |
-| **RNF-14** | Mantenibilidad                   | Cobertura > 80 %; complejidad ≤ 10              |
-| **RNF-15** | Seguridad de autenticación       | Rate limiting; bloqueo al 5.º intento           |
+| ID         | Requisito                        | Umbral                                                                               |
+| :--------- | :------------------------------- | :----------------------------------------------------------------------------------- |
+| **RNF-01** | Concurrencia                     | 100 usuarios sin degradación                                                         |
+| **RNF-02** | Tiempo al primer segmento (TTIS) | ≤ 2,5 s en red ≥ 10 Mbps                                                             |
+| **RNF-03** | Fluidez                          | ≥ 30 FPS en paneo/zoom                                                               |
+| **RNF-04** | Ingesta                          | ≤ 30 s para EDF < 50 MB                                                              |
+| **RNF-05** | Privacidad                       | Ley 25.326; 0 % PII residual                                                         |
+| **RNF-06** | Cifrado                          | HTTPS/TLS 1.3                                                                        |
+| **RNF-07** | Navegadores                      | 2 últimas versiones de Chromium, Gecko y WebKit                                      |
+| **RNF-08** | Responsive                       | 32 canales en desktop; 1–2 en móvil                                                  |
+| **RNF-09** | Usabilidad                       | “Buscar–abrir–configurar” < 5 min                                                    |
+| **RNF-10** | Disponibilidad                   | ≥ 99,9 % mensual                                                                     |
+| **RNF-11** | Backup                           | Diario; RTO ≤ 4 h; RPO ≤ 24 h                                                        |
+| **RNF-12** | Accesibilidad                    | WCAG 2.1 AA                                                                          |
+| **RNF-13** | Auditabilidad                    | 100 % de altas, bajas, ediciones y descargas con usuario, fecha, acción y resultado  |
+| **RNF-14** | Mantenibilidad                   | Cobertura > 80 % en lógica crítica; complejidad ciclomática ≤ 10; lint/tipado limpio |
+| **RNF-15** | Seguridad de autenticación       | Rate limiting; bloqueo al 5.º intento                                                |
 
 ### 8.4. Transición y restricciones
 
@@ -242,9 +242,9 @@ La trazabilidad completa (necesidad → requisito → EDT → prueba) está en l
 ├── 1.3 Software: Banco de Señales
 │   ├── 1.3.1 Autenticación y seguridad
 │   ├── 1.3.2 Gestión de señales
-│   └── 1.3.3 Consulta y visualización
+│   └── 1.3.3 Módulo de consulta y visualización
 ├── 1.4 Aseguramiento de Calidad
-└── 1.5 Sistema desplegado en producción
+└── 1.5 Sistema desplegado en ambiente de producción
 ```
 
 El detalle de paquetes y actividades está en el **Diccionario del EDT (06)**.
@@ -292,13 +292,13 @@ Ningún riesgo **crítico (15–25)** puede quedar residual al cierre. Los riesg
 
 ### 10.3. Riesgos principales del escenario
 
-| ID     | Riesgo                                 | Respuesta                                                              |
-| :----- | :------------------------------------- | :--------------------------------------------------------------------- |
-| **R1** | Demora en la entrega de EDF por el GAB | Obtener señales de otras fuentes desde H1; usar PhysioNet o sintéticos |
-| **R2** | Bajo rendimiento del visualizador      | Chunking, Canvas/WebGL, pruebas de carga tempranas                     |
-| **R3** | Reducción de disponibilidad del equipo | Margen entre H2 y H3; planificación flexible                           |
+| ID       | Riesgo                                 | Respuesta                                                              |
+| :------- | :------------------------------------- | :--------------------------------------------------------------------- |
+| **R-01** | Demora en la entrega de EDF por el GAB | Obtener señales de otras fuentes desde H1; usar PhysioNet o sintéticos |
+| **R-02** | Bajo rendimiento del visualizador      | Chunking, Canvas/WebGL, pruebas de carga tempranas                     |
+| **R-03** | Reducción de disponibilidad del equipo | Margen entre H2 y H3; planificación flexible                           |
 
-La **matriz de riesgos (XX)** define la evaluación. El registro completo con IDs **R-01…R-12** y oportunidades **O-01…O-03** se referencia en el plan integrador; si no está publicado, es una deuda documental a cerrar (ver sección 15).
+La **matriz de riesgos (XX)** contiene la evaluación P×I, el listado de los **69 riesgos declarados en las actividades del EDT**, el registro de los **12 riesgos principales R-01…R-12** (con dueño, disparador, contingencia y residual), las oportunidades **O-01…O-03** y los **10 riesgos bajos R-13…R-22**, que se aceptan sin plan de contingencia. Los riesgos R-01, R-02 y R-03 corresponden a los R1, R2 y R3 del Acta.
 
 ## 11. Interesados y comunicaciones
 
@@ -375,7 +375,7 @@ Se adopta una estrategia de **wiki organizacional + Docs-as-Code**: una wiki cen
 - **13 — Evaluaciones de Desempeño** aplica una evaluación multidimensional 360°: autoevaluación, pares, cliente, responsable del servicio (RDS) y evaluación ascendente del equipo a la dirección, con fichas integrales por integrante.
 - **Plan de Mejora de Competencias** (cierre del 11) define las acciones PM-01…PM-06, sus costos y sus indicadores; la eficacia de cada acción se documenta en `evaluacion-de-planes/`.
 
-> La matriz de competencias **no es una RACI**. La asignación R/A/C/I se gestiona en la matriz RACI del plan integrador. Si esa matriz no está publicada, es una deuda documental.
+> La matriz de competencias **no es una RACI**. La asignación R/A/C/I se publica en la [[matriz-raci|Matriz RACI]] (`v1.0`, RFC-020) y complementa el catálogo de competencias.
 
 ### 12.6. Aceptación y cierre
 
@@ -429,23 +429,23 @@ PMBOK 7 no prescribe 49 procesos: propone **12 principios** y **8 dominios de de
 
 ### 13.4. Técnicas de PMBOK 6 que se conservan
 
-| Técnica / artefacto                                              | Uso en BioSignal  |
-| :--------------------------------------------------------------- | :---------------- |
-| Acta de Constitución                                             | 02                |
-| Recopilar requisitos / definir alcance                           | 03 y 04           |
-| EDT y diccionario                                                | 05 y 06           |
-| Estimar duraciones con PERT                                      | 06                |
-| Estimar costos y presupuesto                                     | 06 y 11 del Acta  |
-| Planificar / gestionar / controlar calidad                       | 12                |
-| Planificar / identificar / analizar / responder riesgos          | XX                |
-| Planificar / efectuar / controlar adquisiciones                  | 08                |
-| Planificar / gestionar comunicaciones                            | 02b               |
-| Planificar / gestionar interesados                               | 02b               |
-| Monitorear y controlar el trabajo / control integrado de cambios | 09                |
-| Gestionar el conocimiento                                        | 10                |
-| Adquirir / desarrollar / dirigir al equipo                       | 11 y 13           |
-| Controlar cronograma y costos con EVM                            | 06, 12 y reportes |
-| Cerrar proyecto o fase                                           | 06 (1.1.6)        |
+| Técnica / artefacto                                              | Uso en BioSignal            |
+| :--------------------------------------------------------------- | :-------------------------- |
+| Acta de Constitución                                             | 02                          |
+| Recopilar requisitos / definir alcance                           | 03 y 04                     |
+| EDT y diccionario                                                | 05 y 06                     |
+| Estimar duraciones con PERT                                      | 06                          |
+| Estimar costos y presupuesto                                     | 06 y 11 del Acta            |
+| Planificar / gestionar / controlar calidad                       | 12                          |
+| Planificar / identificar / analizar / responder riesgos          | XX                          |
+| Planificar / efectuar / controlar adquisiciones                  | Adquisiciones y Proveedores |
+| Planificar / gestionar comunicaciones                            | 02b                         |
+| Planificar / gestionar interesados                               | 02b                         |
+| Monitorear y controlar el trabajo / control integrado de cambios | 09                          |
+| Gestionar el conocimiento                                        | 10                          |
+| Adquirir / desarrollar / dirigir al equipo                       | 11 y 13                     |
+| Controlar cronograma y costos con EVM                            | 06, 12 y reportes           |
+| Cerrar proyecto o fase                                           | 06 (1.1.6)                  |
 
 ### 13.5. Lo que se deja fuera o se adapta (registro de tailoring)
 
@@ -468,7 +468,7 @@ PMBOK 7 no prescribe 49 procesos: propone **12 principios** y **8 dominios de de
 
 Si BioSignal fuera un proyecto real, habría que:
 
-- Publicar el **plan integrador**, el **registro de tailoring**, la **RACI** y el **registro completo de riesgos**.
+- Publicar el **plan integrador**, el **registro de tailoring** y el **registro completo de riesgos**.
 - Reemplazar las compras simuladas por contratos y órdenes de compra reales.
 - Medir beneficios post-cierre con un plan formal de realización de beneficios.
 - Ejecutar el producto, el despliegue, la UAT y las auditorías con datos reales.
@@ -477,36 +477,42 @@ Si BioSignal fuera un proyecto real, habría que:
 
 ## 14. Mapa de consignas, documentos y PMBOK 7
 
-| Consigna                           | Documento principal                                      | Dominio / principio PMBOK 7         | Estado                         |
-| :--------------------------------- | :------------------------------------------------------- | :---------------------------------- | :----------------------------- |
-| 02 — Acta de Constitución          | `02-acta-de-constitucion.md`                             | Interesados, Planificación, Entrega | Publicado                      |
-| 02b — Comunicaciones               | `02b-gestion-de-las-comunicaciones.md`                   | Interesados                         | Publicado                      |
-| 02b — Partes Interesadas           | `02b-gestion-de-las-partes-interesadas.md`               | Interesados                         | Publicado                      |
-| 03 — Requisitos                    | `03-especificacion-de-requisitos.md`                     | Planificación, Entrega              | Publicado                      |
-| 04 — Enunciado del Alcance         | `04-enunciado-del-alance-del-proyecto.md` (EDT 1.1.3)    | Planificación                       | Publicado                      |
-| 05 — EDT                           | `05-estructura-de-desglose-detrabajo.md`                 | Planificación                       | Publicado                      |
-| 06 — Diccionario del EDT           | `06-diccionario-del-edt.md`                              | Planificación, Medición             | Publicado                      |
-| 06b — Actividades en Jira          | Evidencia externa / diccionario                          | Trabajo del Proyecto, Planificación | **No versionado en este repo** |
-| 07 — Matriz de Trazabilidad        | `07-matriz-de-trazabilidad-de-requisitos.md`             | Planificación, Medición             | Publicado                      |
-| XX — Matriz de Riesgos             | `XX-matriz-de-riesgos.md`                                | Incertidumbre                       | Publicado                      |
-| 08 — Adquisiciones                 | `08-gestion-de-adquisiciones.md`                         | Trabajo del Proyecto                | Publicado                      |
-| 09 — Cambios y configuración       | `09-gestion-y-control-de-cambios.md`                     | Trabajo del Proyecto, Planificación | Publicado                      |
-| 10 — Conocimiento                  | `10-gestion-de-conocimiento.md`                          | Trabajo del Proyecto, Equipo        | Publicado                      |
-| 11 — Competencias                  | `11-matriz-de-competencias.md` + `evaluacion-de-planes/` | Equipo                              | Publicado                      |
-| 12 — Calidad                       | `12-gestion-de-calidad.md`                               | Entrega, Medición                   | Publicado                      |
-| 13 — Evaluaciones de desempeño     | `13-evaluaciones-de-desempeño.md` + carpeta              | Equipo, Medición                    | Publicado                      |
-| EDT 1.1.4 — Plan para la dirección | `XX-plan-para-la-direccion-del-proyecto.md`              | Planificación, Medición             | Publicado                      |
-| EDT 1.1.5 — Reportes de avance     | `XX-reportes-de-avance-y-seguimiento.md`                 | Medición, Trabajo del Proyecto      | Publicado                      |
-| EDT 1.1.6 — Acta de cierre         | `XX-acta-de-cierre-del-proyecto.md`                      | Entrega, Medición                   | Publicado (v0.9, para firma)   |
+| Consigna                           | Documento principal                                   | Dominio / principio PMBOK 7         | Estado                         |
+| :--------------------------------- | :---------------------------------------------------- | :---------------------------------- | :----------------------------- |
+| 02 — Acta de Constitución          | `acta-de-constitucion.md`                             | Interesados, Planificación, Entrega | Publicado                      |
+| 02b — Comunicaciones               | `gestion-de-las-comunicaciones.md`                    | Interesados                         | Publicado                      |
+| 02b — Partes Interesadas           | `gestion-de-las-partes-interesadas.md`                | Interesados                         | Publicado                      |
+| 03 — Requisitos                    | `especificacion-de-requisitos.md`                     | Planificación, Entrega              | Publicado                      |
+| 04 — Enunciado del Alcance         | `enunciado-del-alcance-del-proyecto.md` (EDT 1.1.3)   | Planificación                       | Publicado                      |
+| 05 — EDT                           | `estructura-de-desglose-detrabajo.md`                 | Planificación                       | Publicado                      |
+| 06 — Diccionario del EDT           | `diccionario-del-edt.md`                              | Planificación, Medición             | Publicado                      |
+| 06b — Actividades en Jira          | Evidencia externa / diccionario                       | Trabajo del Proyecto, Planificación | **No versionado en este repo** |
+| 07 — Matriz de Trazabilidad        | `matriz-de-trazabilidad-de-requisitos.md`             | Planificación, Medición             | Publicado                      |
+| XX — Matriz de Riesgos             | `matriz-de-riesgos.md`                                | Incertidumbre                       | Publicado                      |
+| Adquisiciones                      | `gestion-de-adquisiciones.md`                         | Trabajo del Proyecto                | Publicado                      |
+| Proveedores                        | `gestion-de-proveedores.md`                           | Trabajo del Proyecto                | Publicado                      |
+| 09 — Cambios y configuración       | `gestion-y-control-de-cambios.md`                     | Trabajo del Proyecto, Planificación | Publicado                      |
+| 10 — Conocimiento                  | `gestion-de-conocimiento.md`                          | Trabajo del Proyecto, Equipo        | Publicado                      |
+| 11 — Competencias                  | `matriz-de-competencias.md` + `evaluacion-de-planes/` | Equipo                              | Publicado                      |
+| 12 — Calidad                       | `gestion-de-calidad.md`                               | Entrega, Medición                   | Publicado                      |
+| 13 — Evaluaciones de desempeño     | `evaluaciones-de-desempeño.md` + carpeta              | Equipo, Medición                    | Publicado                      |
+| XX — Matriz RACI                   | `matriz-raci.md`                                      | Equipo, Planificación               | Publicado (v1.0, RFC-020)      |
+| EDT 1.1.4 — Plan para la dirección | `plan-para-la-direccion-del-proyecto.md`              | Planificación, Medición             | Publicado                      |
+| EDT 1.1.5 — Reportes de avance     | `reportes-de-avance-y-seguimiento.md`                 | Medición, Trabajo del Proyecto      | Publicado                      |
+| EDT 1.1.6 — Acta de cierre         | `acta-de-cierre-del-proyecto.md`                      | Entrega, Medición                   | Publicado (v0.9, para firma)   |
+| XX — Abreviaciones                 | `abreviaciones.md`                                    | Glosario                            | Publicado                      |
+| XX — Diagrama de Gantt             | `diagrama-gant.md`                                    | Planificación                       | Publicado                      |
 
 ## 15. Estado de avance y deudas documentales
 
 ### 15.1. Publicado y utilizable
 
-- Acta, ERS, Alcance, EDT, Diccionario, RTM, Matriz de Riesgos, Adquisiciones, Cambios, Conocimiento, Competencias, Calidad y Evaluaciones.
+- Acta, ERS, Alcance, EDT, Diccionario, RTM, Matriz de Riesgos, Adquisiciones, Proveedores, Cambios, Conocimiento, Competencias, Calidad y Evaluaciones.
 - Comunicaciones y Partes Interesadas.
 - Evaluación de planes de mejora: un documento de resultados por cada acción PM-01…PM-06.
 - Enunciado del alcance (EDT 1.1.3), plan para la dirección, reportes de avance y acta de cierre (paquetes EDT 1.1.3 a 1.1.6).
+- Registro de riesgos completo en la Matriz de Riesgos: 69 riesgos por actividad, R-01…R-12, oportunidades O-01…O-03 y riesgos bajos R-13…R-22 aceptados sin plan de contingencia.
+- Matriz RACI (v1.0, propuesta registrada como RFC-020).
 - Índice del sitio.
 
 ### 15.2. Referenciado pero no publicado como documento autónomo
@@ -515,8 +521,6 @@ Si BioSignal fuera un proyecto real, habría que:
 | :----------------------------- | :-------------------------------------------- | :--------------------------------------------------------------------------------------------------------------- |
 | Plan integrador                | RFC-006; riesgos; calidad                     | Cubierto por `XX-plan-para-la-direccion-del-proyecto.md` (el “plan integrador” es su alias)                      |
 | Registro de tailoring          | RFC-006; borradores de calidad y competencias | Referenciado; este documento cubre parte del contenido                                                           |
-| Matriz RACI                    | 11 Competencias; 12 Calidad                   | Referenciada; no hay archivo RACI                                                                                |
-| Registro de riesgos R-01…R-12  | XX Matriz de Riesgos                          | Referenciado; no está el registro completo                                                                       |
 | Caso de negocio                | RFC-006                                       | Referenciado; la justificación está en el Acta                                                                   |
 | Registro de beneficios         | RFC-006; 04 Alcance                           | Referenciado; la tabla B-02/B-03/B-04 está en el Alcance                                                         |
 | Evidencia Jira (06b)           | Consigna 06b                                  | No versionada en este repo                                                                                       |
@@ -524,12 +528,13 @@ Si BioSignal fuera un proyecto real, habría que:
 
 ### 15.3. Inconsistencias a revisar
 
-- El **Acta v2.0** figura como “Aprobado” en su registro de cambios, pero el **RFC-004** del Change Log está “Pendiente Sponsor”. Definir cuál es el estado formal.
+- **Resuelto (RFC-019):** el **Acta v2.0** figura como “Aprobado” en su registro de cambios y el **RFC-004** del Change Log quedó alineado como “Aprobado / Implementado (Acta v2.1 por RFC-018)”. El Acta vigente es **v2.1**.
 - Varios documentos están en **v1.1/v2.0 “Propuesto (pendiente CCB)”**. El Change Log debe ser la referencia única del estado.
-- La **matriz de riesgos** promete un registro R-01…R-12 que no está publicado; sin él, la gestión de riesgos queda incompleta.
-- La **matriz de competencias** se declara catálogo y no RACI; si no existe la RACI, la asignación de responsabilidades queda distribuida entre varios documentos.
+- El prefijo `O-` se usa tanto para objetivos (`O-01…O-07`) como para oportunidades de riesgo (`O-01…O-03`). No se renombran IDs estables; la ambigüedad queda documentada en la Matriz de Riesgos y pendiente de RFC.
+- **RFC-019** registra la aclaración de EP-01: la expiración por inactividad a 30 minutos aplica a la sesión del Administrador (RF-02/RNF-15), no a Consultor.
+- La **matriz de competencias** se declara catálogo y no RACI; la asignación R/A/C/I se concentra en la [[matriz-raci|Matriz RACI]] (v1.0, RFC-020), pendiente de ratificación del CCB.
 - La **evaluación 360°** ya cuenta con cobertura documentada y evaluación ascendente; queda pendiente repetirla al cierre de la primera fase formal.
-- El **EDT y el diccionario** no tienen un paquete específico para adquisiciones ni para la evaluación de proveedores: el circuito del documento 08 se apoya en `1.1.4` sin desagregarse.
+- El **EDT y el diccionario** no tienen un paquete específico para adquisiciones ni para la evaluación de proveedores: los circuitos de [[gestion-de-adquisiciones|Adquisiciones]] y [[gestion-de-proveedores|Proveedores]] se apoyan en `1.1.4` sin desagregarse.
 
 > Estas brechas no invalidan el trabajo: son tareas de cierre para que la documentación quede coherente con lo que ella misma declara.
 
@@ -538,9 +543,9 @@ Si BioSignal fuera un proyecto real, habría que:
 ### 16.1. Documentos
 
 - Formato Markdown con frontmatter YAML: `project`, `version`, `title`, `aliases`, `authors`, `date`.
-- Nombres de archivo con prefijo numérico (`02-`, `03-`, …) y guiones.
-- Enlaces internos estilo Obsidian (`[[...]]`) o relativos a `.md` con anclas de sección.
-- Fechas en formato `dd/mm/aaaa`.
+- Nombres de archivo en kebab-case **sin prefijo numérico** en `content/`; las consignas en `content/consignas/` conservan sus prefijos (`02-`, `03-`, `06b-`, …) y no se publican.
+- Enlaces internos estilo Obsidian (`[[...]]`) o relativos a `.md` con anclas de sección. No se enlaza desde documentos publicados a `contexto-del-proyecto.md`, que está excluido del sitio.
+- Fechas en el cuerpo en formato `dd/mm/aaaa`; el campo `date` del frontmatter usa ISO `YYYY-MM-DD`.
 - Moneda: `USD` para caja y `ARS` para esfuerzo interno; no mezclar.
 - Versionado: `v0.x` en revisión, `v1.0` aprobado, `v1.x` corrección menor.
 - Todo cambio de alcance, plazo, costo o beneficio requiere RFC y registro en el Change Log.
@@ -548,8 +553,8 @@ Si BioSignal fuera un proyecto real, habría que:
 ### 16.2. Sitio
 
 - `content/` es la raíz publicada.
-- `content/borradores/` y `content/consignas/` están excluidos por `ignorePatterns`.
-- El índice (`index.md`) lista los documentos publicados.
+- `content/borradores/`, `content/consignas/` y `content/contexto-del-proyecto.md` están excluidos por `ignorePatterns`.
+- El índice (`index.md`) lista los documentos publicados, incluidos Riesgos, Plan, Reportes, Acta de cierre, Gantt y Abreviaciones.
 - La publicación se genera con Quartz; la versión vigente es la del repositorio.
 
 ### 16.3. Reglas de coherencia
@@ -557,7 +562,7 @@ Si BioSignal fuera un proyecto real, habría que:
 1. No inventar métricas, fechas, costos ni stakeholders que no estén en los documentos fuente.
 2. Si se agrega un requisito, actualizar ERS, RTM y, si impacta, EDT y Alcance.
 3. Si se cambia un umbral, revisar todas las menciones (Acta, ERS, Alcance, Calidad, RTM).
-4. Mantener los IDs (`O-`, `EP-`, `EJ-`, `H`, `RF-`, `RNF-`, `RN-`, `RI-`, `RT-`, `RP-`, `R-`, `RFC-`) estables.
+4. Mantener los IDs (`O-`, `EP-`, `EJ-`, `H1…H7`, `RF-`, `RNF-`, `RN-`, `RI-`, `RT-`, `RP-`, `R-`, `RFC-`, `T-`, `PM-`, `B-`, `INS-`, `CI-*`) estables. `O-` se usa para objetivos y oportunidades de riesgo; no se renumera sin RFC.
 5. No usar datos personales reales; todo EDF debe ser sintético o anonimizado.
 6. Marcar explícitamente los supuestos y las decisiones de tailoring.
 7. Si un documento contradice a otro, gana el documento fuente y se abre RFC para corregir.

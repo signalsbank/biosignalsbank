@@ -6,7 +6,7 @@ aliases:
   - "1.1.5"
 ---
 
-> [[06-diccionario-del-edt|Índice del Diccionario del EDT]] · Sección: 1.1 Gestión del Proyecto
+> [[diccionario-del-edt|Índice del Diccionario del EDT]] · Sección: 1.1 Gestión del Proyecto
 
 - **Código:** 1.1.5
 - **Denominación:** Reportes de avance y seguimiento
@@ -14,7 +14,7 @@ aliases:
 - **Descripción:** Informes ejecutivos y operativos emitidos periódicamente que reflejan el avance porcentual, estado de hitos, desempeño del cronograma (SPI), control presupuestal (CPI), riesgos materializados y cambios aprobados.
 - **Prerequisitos:** 1.1.4 Plan para la dirección del proyecto aprobado.
 
-> **Documento asociado:** [[XX-reportes-de-avance-y-seguimiento|Reportes de Avance y Seguimiento]].
+> **Documento asociado:** [[reportes-de-avance-y-seguimiento|Reportes de Avance y Seguimiento]].
 
 ## Actividades
 

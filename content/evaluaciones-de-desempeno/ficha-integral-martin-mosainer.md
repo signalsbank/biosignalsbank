@@ -1,5 +1,5 @@
 ---
-project: Banco de Señales Biomédicas ("BioSignalsBank")
+project: BioSignal
 version: 1
 title: Ficha integral — Martín Mosainer (Full-Stack / Soporte)
 aliases:

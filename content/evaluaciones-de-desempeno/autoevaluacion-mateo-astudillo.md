@@ -1,5 +1,5 @@
 ---
-project: Banco de Señales Biomédicas ("BioSignalsBank")
+project: BioSignal
 version: 1
 title: Autoevaluación — Mateo Astudillo (PM)
 aliases:

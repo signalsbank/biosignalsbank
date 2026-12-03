@@ -3,7 +3,6 @@ project: BioSignal
 version: 1.0
 title: Abreviaciones y siglas
 aliases:
-  - "Abreviaciones"
   - "Abreviaturas"
   - "Siglas"
   - "Glosario de siglas"
@@ -17,7 +16,7 @@ Este documento reúne las **siglas y acrónimos** que se usan en los documentos 
 
 > **Cómo se usa:** cada entrada tiene un encabezado con la sigla exacta. Los documentos enlazan la **primera aparición** de cada sigla a la entrada correspondiente; por eso los enlaces apuntan a este archivo y no a una definición duplicada en cada documento.
 
-Complementa el glosario del contexto del proyecto y el glosario de la wiki organizacional descrito en [[10-gestion-de-conocimiento|Gestión del Conocimiento]].
+Complementa el glosario del contexto del proyecto y el glosario de la wiki organizacional descrito en [[gestion-de-conocimiento|Gestión del Conocimiento]].
 
 ## Organización, roles y gobernanza
 
@@ -97,15 +96,15 @@ No aplica. Se usa en las evaluaciones de desempeño cuando un instrumento no cor
 
 #### ERS
 
-Especificación de Requisitos de Software (documento [[03-especificacion-de-requisitos|03]]). Define requisitos funcionales, no funcionales, de transición y restricciones.
+Especificación de Requisitos de Software (documento [[especificacion-de-requisitos|03]]). Define requisitos funcionales, no funcionales, de transición y restricciones.
 
 #### RTM
 
-_Requirements Traceability Matrix_ o Matriz de Trazabilidad de Requisitos (documento [[07-matriz-de-trazabilidad-de-requisitos|07]]). Vincula necesidad, requisito, paquete del EDT y prueba.
+_Requirements Traceability Matrix_ o Matriz de Trazabilidad de Requisitos (documento [[matriz-de-trazabilidad-de-requisitos|07]]). Vincula necesidad, requisito, paquete del EDT y prueba.
 
 #### EDT
 
-Estructura de Desglose del Trabajo. Descomposición jerárquica del alcance en paquetes y actividades (documentos [[05-estructura-de-desglose-detrabajo|05]] y [[06-diccionario-del-edt|06]]).
+Estructura de Desglose del Trabajo. Descomposición jerárquica del alcance en paquetes y actividades (documentos [[estructura-de-desglose-detrabajo|05]] y [[diccionario-del-edt|06]]).
 
 #### WBS
 

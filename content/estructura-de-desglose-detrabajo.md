@@ -1,11 +1,11 @@
 ---
 project: BioSignal
 version: 3
-title: 5. Estructura de Desglose de Trabajo
+title: Estructura de Desglose de Trabajo
 aliases:
-  - "Estructura de Desglose de Trabajo"
-  - "EDT"
-  - "WBS"
+  - Estructura de Desglose de Trabajo
+  - EDT
+  - WBS
 ---
 
 ```
@@ -29,7 +29,7 @@ aliases:
             1.3.2.1 Formulario y procesador de carga (alta)
             1.3.2.2 Interfaz de edición de metadatos (modificación)
             1.3.2.3 Mecanismo de baja lógica (baja)
-        1.3.3 Módulo de consulta y visualización pública
+        1.3.3 Módulo de consulta y visualización
             1.3.3.1 Motor de búsqueda y filtrado por metadatos
             1.3.3.2 Renderizador interactivo de señales
             1.3.3.3 Herramienta de exportación de registros

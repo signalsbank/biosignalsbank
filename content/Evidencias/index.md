@@ -8,6 +8,6 @@ title: "Imágenes"
 
 ## Archivos
 
-![Correo electrónico](./email.png)
+![Correo electrónico](email.png)
 
-![Impedimentos en Discord](./impedimentos-discord.png)
+![Impedimentos en Discord](impedimentos-discord.png)

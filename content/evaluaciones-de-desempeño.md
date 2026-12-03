@@ -1,11 +1,10 @@
 ---
-project: Banco de Señales Biomédicas ("BioSignalsBank")
-version: 2.0
-title: "13. Evaluaciones de desempeño"
+project: BioSignal
+version: 2
+title: Evaluaciones de desempeño
 aliases:
-  - "Evaluaciones de desempeño"
-  - "13. Evaluaciones de Desempeño"
-  - "Evaluaciones"
+  - 13. Evaluaciones de Desempeño
+  - Evaluaciones
 authors: Mateo Astudillo, Ignacio Ávila
 date: 2026-11-09
 ---
@@ -22,27 +21,27 @@ El formato de cada instrumento sigue el documento [[evaluaciones-de-desempeno/fo
 
 ## 1. Cobertura 360°
 
-| Integrante                                          | Auto |    Pares    | Cliente | [[XX-abreviaciones#RDS\|RDS]] / [[XX-abreviaciones#PMO\|PMO]] / Ascendente |
-| :-------------------------------------------------- | :--: | :---------: | :-----: | :------------------------------------------------------------------------: |
-| Mateo Astudillo ([[XX-abreviaciones#PM\|PM]])       |  Sí  |     N/A     |   Sí    |                                 Ascendente                                 |
-| Ignacio Ávila ([[XX-abreviaciones#APM\|APM]] / RDS) |  Sí  |     N/A     |   Sí    |                              PMO + ascendente                              |
-| Germán Herrera                                      |  Sí  | Sí (Martín) |   N/A   |                                    RDS                                     |
-| Martín Mosainer                                     |  Sí  |  Sí (Eber)  |   N/A   |                                    RDS                                     |
-| Rocío Pereyra                                       |  Sí  | Sí (Germán) |   N/A   |                                    RDS                                     |
-| Eber Chiecher                                       |  Sí  | Sí (Rocío)  |   N/A   |                                    RDS                                     |
+| Integrante                                       | Auto |    Pares    | Cliente | [[abreviaciones#RDS\|RDS]] / [[abreviaciones#PMO\|PMO]] / Ascendente |
+| :----------------------------------------------- | :--: | :---------: | :-----: | :------------------------------------------------------------------: |
+| Mateo Astudillo ([[abreviaciones#PM\|PM]])       |  Sí  |     N/A     |   Sí    |                              Ascendente                              |
+| Ignacio Ávila ([[abreviaciones#APM\|APM]] / RDS) |  Sí  |     N/A     |   Sí    |                           PMO + ascendente                           |
+| Germán Herrera                                   |  Sí  | Sí (Martín) |   N/A   |                                 RDS                                  |
+| Martín Mosainer                                  |  Sí  |  Sí (Eber)  |   N/A   |                                 RDS                                  |
+| Rocío Pereyra                                    |  Sí  | Sí (Germán) |   N/A   |                                 RDS                                  |
+| Eber Chiecher                                    |  Sí  | Sí (Rocío)  |   N/A   |                                 RDS                                  |
 
 > `N/A` significa que el instrumento no aplica al rol en esta etapa. La cobertura se completa con la evaluación ascendente del equipo a la dirección y con la evaluación de jefatura/PMO del APM.
 
 ## 2. Autoevaluaciones
 
-| Integrante      | Rol                                   | Archivo                                                      | Promedio | Puntaje |
-| --------------- | ------------------------------------- | ------------------------------------------------------------ | :------: | :-----: |
-| Mateo Astudillo | Director del Proyecto (PM)            | [[evaluaciones-de-desempeno/autoevaluacion-mateo-astudillo]] |   4,00   | 80,0 %  |
-| Ignacio Ávila   | Asistente PM / RDS                    | [[evaluaciones-de-desempeno/autoevaluacion-ignacio-avila]]   |   4,10   | 82,0 %  |
-| Germán Herrera  | Backend / [[XX-abreviaciones#QA\|QA]] | [[evaluaciones-de-desempeno/autoevaluacion-german-herrera]]  |   3,40   | 68,0 %  |
-| Martín Mosainer | Full-Stack / Soporte                  | [[evaluaciones-de-desempeno/autoevaluacion-martin-mosainer]] |   3,60   | 72,0 %  |
-| Rocío Pereyra   | Frontend                              | [[evaluaciones-de-desempeno/autoevaluacion-rocio-pereyra]]   |   3,90   | 78,0 %  |
-| Eber Chiecher   | Backend / Infraestructura             | [[evaluaciones-de-desempeno/autoevaluacion-eber-chiecher]]   |   3,90   | 78,0 %  |
+| Integrante      | Rol                                | Archivo                                                      | Promedio | Puntaje |
+| --------------- | ---------------------------------- | ------------------------------------------------------------ | :------: | :-----: |
+| Mateo Astudillo | Director del Proyecto (PM)         | [[evaluaciones-de-desempeno/autoevaluacion-mateo-astudillo]] |   4,00   | 80,0 %  |
+| Ignacio Ávila   | Asistente PM / RDS                 | [[evaluaciones-de-desempeno/autoevaluacion-ignacio-avila]]   |   4,10   | 82,0 %  |
+| Germán Herrera  | Backend / [[abreviaciones#QA\|QA]] | [[evaluaciones-de-desempeno/autoevaluacion-german-herrera]]  |   3,40   | 68,0 %  |
+| Martín Mosainer | Full-Stack / Soporte               | [[evaluaciones-de-desempeno/autoevaluacion-martin-mosainer]] |   3,60   | 72,0 %  |
+| Rocío Pereyra   | Frontend                           | [[evaluaciones-de-desempeno/autoevaluacion-rocio-pereyra]]   |   3,90   | 78,0 %  |
+| Eber Chiecher   | Backend / Infraestructura          | [[evaluaciones-de-desempeno/autoevaluacion-eber-chiecher]]   |   3,90   | 78,0 %  |
 
 ## 3. Evaluación de pares
 
@@ -55,10 +54,10 @@ El formato de cada instrumento sigue el documento [[evaluaciones-de-desempeno/fo
 
 ## 4. Evaluación del cliente
 
-| Evaluado        | Evaluador                                                                                    | Archivo                                               | Promedio | Puntaje |
-| --------------- | -------------------------------------------------------------------------------------------- | ----------------------------------------------------- | :------: | :-----: |
-| Mateo Astudillo | Ing. Alejandro Rosas ([[XX-abreviaciones#EICA\|EICA]] — [[XX-abreviaciones#UNViMe\|UNViMe]]) | [[evaluaciones-de-desempeno/cliente-mateo-astudillo]] |   4,40   | 88,0 %  |
-| Ignacio Ávila   | Ing. Alejandro Rosas (EICA — UNViMe)                                                         | [[evaluaciones-de-desempeno/cliente-ignacio-avila]]   |   4,56   | 91,1 %  |
+| Evaluado        | Evaluador                                                                              | Archivo                                               | Promedio | Puntaje |
+| --------------- | -------------------------------------------------------------------------------------- | ----------------------------------------------------- | :------: | :-----: |
+| Mateo Astudillo | Ing. Alejandro Rosas ([[abreviaciones#EICA\|EICA]] — [[abreviaciones#UNViMe\|UNViMe]]) | [[evaluaciones-de-desempeno/cliente-mateo-astudillo]] |   4,40   | 88,0 %  |
+| Ignacio Ávila   | Ing. Alejandro Rosas (EICA — UNViMe)                                                   | [[evaluaciones-de-desempeno/cliente-ignacio-avila]]   |   4,56   | 91,1 %  |
 
 ## 5. Evaluación ascendente del equipo a la dirección
 
@@ -102,7 +101,7 @@ Cada ficha profundiza **una fuente** (cliente, jefatura/PMO o RDS); no es un pro
 ## 9. Observaciones generales
 
 - La evaluación preliminar muestra un equipo con desempeño medio-alto y brechas concentradas en autonomía, anticipación de riesgos y tiempos de respuesta.
-- Las brechas se trasladan al **Plan de Mejora de Competencias** ([[11-matriz-de-competencias|documento 11]]) para que la evaluación no quede solo como registro.
+- Las brechas se trasladan al **Plan de Mejora de Competencias** ([[matriz-de-competencias|documento 11]]) para que la evaluación no quede solo como registro.
 - La próxima medición 360° se realizará al cierre de la primera fase formal, con la misma escala y la misma regla de cálculo.
 
 ## 10. Registro de Cambios

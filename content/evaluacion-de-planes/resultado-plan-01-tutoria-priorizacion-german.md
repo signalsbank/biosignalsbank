@@ -12,7 +12,7 @@ date: 2027-01-08
 
 # Resultados PM-01 — Tutoría de priorización (Germán Herrera)
 
-> **Plan evaluado:** [[11-matriz-de-competencias#Plan de Mejora de Competencias|PM-01]] · **Tipo:** Tutoría · **Responsable:** PM + Germán Herrera · **Plazo:** 31/12/2026 · **Evaluación:** 08/01/2027
+> **Plan evaluado:** [[matriz-de-competencias#Plan de Mejora de Competencias|PM-01]] · **Tipo:** Tutoría · **Responsable:** PM + Germán Herrera · **Plazo:** 31/12/2026 · **Evaluación:** 08/01/2027
 
 ## 1. Brecha y acción
 
@@ -25,11 +25,11 @@ date: 2027-01-08
 
 ## 2. Línea base
 
-| Métrica                    | Línea base     | Fuente                                                                   |
-| :------------------------- | :------------- | :----------------------------------------------------------------------- |
-| PR revisadas fuera de 48 h | 6 de 10 (60 %) | Registro de PR, 01/10–31/10/2026                                         |
-| RDS de Germán              | 3,60           | [[13-evaluaciones-de-desempeño\|Evaluación 360° preliminar]], 23/10/2026 |
-| Promedio 360° de Germán    | 3,53           | Ibídem                                                                   |
+| Métrica                    | Línea base     | Fuente                                                                |
+| :------------------------- | :------------- | :-------------------------------------------------------------------- |
+| PR revisadas fuera de 48 h | 6 de 10 (60 %) | Registro de PR, 01/10–31/10/2026                                      |
+| RDS de Germán              | 3,60           | [[evaluaciones-de-desempeño\|Evaluación 360° preliminar]], 23/10/2026 |
+| Promedio 360° de Germán    | 3,53           | Ibídem                                                                |
 
 ## 3. Acciones ejecutadas
 
@@ -73,7 +73,7 @@ La hora adicional correspondió a una sesión de seguimiento no prevista. En té
 
 ## 8. Trazabilidad
 
-- Plan: [[11-matriz-de-competencias#Plan de Mejora de Competencias|Documento 11 — Plan de Mejora de Competencias]]
-- Línea base: [[13-evaluaciones-de-desempeño|Documento 13 — Evaluaciones de desempeño]]
+- Plan: [[matriz-de-competencias#Plan de Mejora de Competencias|Documento 11 — Plan de Mejora de Competencias]]
+- Línea base: [[evaluaciones-de-desempeño|Documento 13 — Evaluaciones de desempeño]]
 - Ficha: [[evaluaciones-de-desempeno/ficha-integral-german-herrera|Ficha integral de Germán Herrera]]
 - Tablero: [[evaluacion-de-planes/index|Evaluación de Planes de Mejora]]

@@ -6,7 +6,7 @@ aliases:
   - "1.1.4"
 ---
 
-> [[06-diccionario-del-edt|Índice del Diccionario del EDT]] · Sección: 1.1 Gestión del Proyecto
+> [[diccionario-del-edt|Índice del Diccionario del EDT]] · Sección: 1.1 Gestión del Proyecto
 
 - **Código:** 1.1.4
 - **Denominación:** Plan para la dirección del proyecto
@@ -14,7 +14,7 @@ aliases:
 - **Descripción:** Compendio de planes subsidiarios que consolidan la línea base del alcance (EDT/WBS y diccionario), cronograma maestro, estimación de costos, plan de gestión de calidad, plan de comunicaciones y matriz de gestión de riesgos.
 - **Prerequisitos:** 1.1.1 Acta de constitución y 1.1.2 Especificación de requisitos.
 
-> **Documento asociado:** [[XX-plan-para-la-direccion-del-proyecto|Plan para la Dirección del Proyecto]].
+> **Documento asociado:** [[plan-para-la-direccion-del-proyecto|Plan para la Dirección del Proyecto]].
 
 ## Actividades
 

@@ -12,7 +12,7 @@ date: 2027-02-15
 
 # Evaluación de Planes de Mejora
 
-Este apartado responde, **para cada acción del Plan de Mejora de Competencias** ([[11-matriz-de-competencias#Plan de Mejora de Competencias|documento 11]]), una sola pregunta: **¿la acción funcionó?** Cada plan tiene su documento de resultados con línea base, acciones ejecutadas, evidencia, resultado frente al indicador, costo ejecutado y decisión.
+Este apartado responde, **para cada acción del Plan de Mejora de Competencias** ([[matriz-de-competencias#Plan de Mejora de Competencias|documento 11]]), una sola pregunta: **¿la acción funcionó?** Cada plan tiene su documento de resultados con línea base, acciones ejecutadas, evidencia, resultado frente al indicador, costo ejecutado y decisión.
 
 ## Criterio de eficacia
 
@@ -48,5 +48,5 @@ Este apartado responde, **para cada acción del Plan de Mejora de Competencias**
 
 ## Trazabilidad
 
-- Plan de origen: [[11-matriz-de-competencias#Plan de Mejora de Competencias|Documento 11 — Matriz de Competencias]]
-- Línea base de desempeño: [[13-evaluaciones-de-desempeño|Documento 13 — Evaluaciones de desempeño]]
+- Plan de origen: [[matriz-de-competencias#Plan de Mejora de Competencias|Documento 11 — Matriz de Competencias]]
+- Línea base de desempeño: [[evaluaciones-de-desempeño|Documento 13 — Evaluaciones de desempeño]]

@@ -3,7 +3,6 @@ project: BioSignal
 version: 0.9
 title: Acta de Cierre del Proyecto
 aliases:
-  - "Acta de Cierre del Proyecto"
   - "Acta de cierre"
   - "Cierre"
 authors: Mateo Astudillo, Ignacio Ávila
@@ -32,11 +31,11 @@ date: 2026-12-01
 
 Formalizar la aceptación final de los entregables, evaluar el resultado frente a los objetivos, registrar las lecciones aprendidas y transferir el sistema a la UNViMe, liberando al equipo y cerrando administrativamente el proyecto.
 
-El cierre normal aplica si se cumplen los criterios del [[02-acta-de-constitucion#13. Requisitos de Aprobación del Proyecto|Acta de Constitución]]: los 6 entregables de producto y los 6 de proyecto funcionando y validados, QA superado y cero defectos críticos o bloqueantes.
+El cierre normal aplica si se cumplen los criterios del [[acta-de-constitucion#13. Requisitos de Aprobación del Proyecto|Acta de Constitución]]: los 6 entregables de producto y los 6 de proyecto funcionando y validados, QA superado y cero defectos críticos o bloqueantes.
 
 ## 3. Entregables y aceptación
 
-Criterios de aceptación en [[04-enunciado-del-alance-del-proyecto#4. Criterios de Aceptación de los Entregables|Alcance (04), sección 4]].
+Criterios de aceptación en [[enunciado-del-alcance-del-proyecto#4. Criterios de Aceptación de los Entregables|Alcance (04), sección 4]].
 
 | ID        | Entregable                                | Evidencia de aceptación | Conformidad |
 | :-------- | :---------------------------------------- | :---------------------- | :---------- |
@@ -116,11 +115,11 @@ Con la firma de este acta, el Sponsor y el Director del Proyecto declaran acepta
 
 ## 10. Anexos
 
-- [[04-enunciado-del-alance-del-proyecto|Enunciado del Alcance]]
-- [[07-matriz-de-trazabilidad-de-requisitos|Matriz de Trazabilidad de Requisitos]]
-- [[12-gestion-de-calidad|Plan de Calidad]] y reporte consolidado de QA (EJ-04)
-- [[09-gestion-y-control-de-cambios|Change Log]]
-- [[XX-reportes-de-avance-y-seguimiento|Reportes de avance]] y reporte final
+- [[enunciado-del-alcance-del-proyecto|Enunciado del Alcance]]
+- [[matriz-de-trazabilidad-de-requisitos|Matriz de Trazabilidad de Requisitos]]
+- [[gestion-de-calidad|Plan de Calidad]] y reporte consolidado de QA (EJ-04)
+- [[gestion-y-control-de-cambios|Change Log]]
+- [[reportes-de-avance-y-seguimiento|Reportes de avance]] y reporte final
 
 ## 11. Registro de cambios
 

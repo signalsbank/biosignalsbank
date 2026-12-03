@@ -1,5 +1,5 @@
 ---
-project: Banco de Señales Biomédicas ("BioSignalsBank")
+project: BioSignal
 version: 1
 title: Evaluación de pares — Rocío Pereyra evalúa a Eber Chiecher
 aliases:

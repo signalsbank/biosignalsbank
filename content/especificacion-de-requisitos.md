@@ -1,12 +1,12 @@
 ---
 project: BioSignal
 version: 2
-title: 3. Especificación de Requisitos
+title: Especificación de Requisitos
 aliases:
-  - "Especificación de Requisitos"
-  - "Especificación de Requisitos de Software"
-  - "ERS"
-  - "SRS"
+  - Especificación de Requisitos
+  - Especificación de Requisitos de Software
+  - ERS
+  - SRS
 authors: Mateo Astudillo, Ignacio Ávila
 ---
 
@@ -61,7 +61,7 @@ Definen los objetivos estratégicos, la justificación institucional y el valor 
 
 ### 3.4. Exportación y Descarga
 
-- **RF-14 (Descarga):** El sistema debe permitir descargar el archivo `.edf` **sanitizado (anonimizado), íntegro y trazable** (con hash verificable y registro de descargas en auditoría). La exportación a otros formatos (CSV, JSON, MATLAB) queda fuera de alcance; extendirla requiere RFC y actualización del [[04-enunciado-del-alance-del-proyecto|Enunciado del Alcance]].
+- **RF-14 (Descarga):** El sistema debe permitir descargar el archivo `.edf` **sanitizado (anonimizado), íntegro y trazable** (con hash verificable y registro de descargas en auditoría). La exportación a otros formatos (CSV, JSON, MATLAB) queda fuera de alcance; extendirla requiere RFC y actualización del [[enunciado-del-alcance-del-proyecto|Enunciado del Alcance]].
 
 ## 4. Requisitos No Funcionales y Atributos de Calidad
 
@@ -102,10 +102,10 @@ Definen los objetivos estratégicos, la justificación institucional y el valor 
 
 ## 5. Requisitos de Transición y Preparación Operativa
 
-| ID        | Requisito                                | Criterio de Aceptación                                                                                                   | Dueño                 | Fecha Objetivo                                                                          |
-| --------- | ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ | :-------------------- | :-------------------------------------------------------------------------------------- |
-| **RT-01** | **Dataset Semilla**                      | Carga y verificación previa de al menos **30 registros EDF** (ej. 15 registros de ECG y 15 registros de EEG multicanal). | GAB (con QA)          | 15/01/2027 (Hito [[02-acta-de-constitucion#10. Cronograma de Hitos de Aceptación\|H4]]) |
-| **RT-02** | **Despliegue en Servidor de Producción** | Puesta en marcha en los servidores asignados por la UNViMe.                                                              | Infra / Dirección TIC | 12/02/2027 (Hito [[02-acta-de-constitucion#10. Cronograma de Hitos de Aceptación\|H7]]) |
+| ID        | Requisito                                | Criterio de Aceptación                                                                                                   | Dueño                 | Fecha Objetivo                                                                       |
+| --------- | ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ | :-------------------- | :----------------------------------------------------------------------------------- |
+| **RT-01** | **Dataset Semilla**                      | Carga y verificación previa de al menos **30 registros EDF** (ej. 15 registros de ECG y 15 registros de EEG multicanal). | GAB (con QA)          | 15/01/2027 (Hito [[acta-de-constitucion#10. Cronograma de Hitos de Aceptación\|H4]]) |
+| **RT-02** | **Despliegue en Servidor de Producción** | Puesta en marcha en los servidores asignados por la UNViMe.                                                              | Infra / Dirección TIC | 12/02/2027 (Hito [[acta-de-constitucion#10. Cronograma de Hitos de Aceptación\|H7]]) |
 
 ## 6. Requisitos y Restricciones del Proyecto
 

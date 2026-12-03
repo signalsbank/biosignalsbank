@@ -6,7 +6,7 @@ aliases:
   - "1.1.2"
 ---
 
-> [[06-diccionario-del-edt|Índice del Diccionario del EDT]] · Sección: 1.1 Gestión del Proyecto
+> [[diccionario-del-edt|Índice del Diccionario del EDT]] · Sección: 1.1 Gestión del Proyecto
 
 - **Código:** 1.1.2
 - **Denominación:** Especificación de requisitos de software (SRS)
@@ -24,6 +24,6 @@ aliases:
 | [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-2-especificacion-de-requisitos-de-software-srs/1-1-2-d-elaboracion-del-documento\|1.1.2.D]]        | Elaboración del documento        |             10h | **$140.000** |
 | [[diccionario-del-edt/1-1-gestion-del-proyecto/1-1-2-especificacion-de-requisitos-de-software-srs/1-1-2-e-aprobacion\|1.1.2.E]]                       | Aprobación                       |              1h |  **$35.000** |
 
-- **Fechas:** Semanas 1 a 3 (Hito [[02-acta-de-constitucion#10. Cronograma de Hitos de Aceptación|H2]] — Requisitos aprobados, 13/11/2026).
+- **Fechas:** Semanas 1 a 3 (Hito [[acta-de-constitucion#10. Cronograma de Hitos de Aceptación|H2]] — Requisitos aprobados, 13/11/2026).
 - **Criterios de aceptación:** Documento SRS aprobado formalmente por los líderes de investigación y equipo técnico sin ambigüedades.
 - **Supuestos:** Acceso directo a profesionales del área biomédica para definir las características clínicas de las señales.

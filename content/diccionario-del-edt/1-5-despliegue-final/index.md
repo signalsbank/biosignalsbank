@@ -4,7 +4,7 @@ version: 2
 title: "1.5 Despliegue Final"
 ---
 
-> Sección del [[06-diccionario-del-edt|Diccionario del EDT]].
+> Sección del [[diccionario-del-edt|Diccionario del EDT]].
 
 ## Paquetes de trabajo
 

@@ -12,7 +12,7 @@ date: 2027-02-05
 
 # Resultados PM-02 — Autonomía de UI (Rocío Pereyra)
 
-> **Plan evaluado:** [[11-matriz-de-competencias#Plan de Mejora de Competencias|PM-02]] · **Tipo:** Tutoría / reasignación · **Responsable:** PM + Rocío Pereyra · **Plazo:** 31/01/2027 · **Evaluación:** 05/02/2027
+> **Plan evaluado:** [[matriz-de-competencias#Plan de Mejora de Competencias|PM-02]] · **Tipo:** Tutoría / reasignación · **Responsable:** PM + Rocío Pereyra · **Plazo:** 31/01/2027 · **Evaluación:** 05/02/2027
 
 ## 1. Brecha y acción
 
@@ -25,11 +25,11 @@ date: 2027-02-05
 
 ## 2. Línea base
 
-| Métrica                                 | Línea base | Fuente                                                                   |
-| :-------------------------------------- | :--------- | :----------------------------------------------------------------------- |
-| Consultas evitables al PM/UX en octubre | 5          | Registro de consultas, 01/10–31/10/2026                                  |
-| RDS de autonomía de Rocío               | 4,00       | [[13-evaluaciones-de-desempeño\|Evaluación 360° preliminar]], 23/10/2026 |
-| Promedio 360° de Rocío                  | 4,10       | Ibídem                                                                   |
+| Métrica                                 | Línea base | Fuente                                                                |
+| :-------------------------------------- | :--------- | :-------------------------------------------------------------------- |
+| Consultas evitables al PM/UX en octubre | 5          | Registro de consultas, 01/10–31/10/2026                               |
+| RDS de autonomía de Rocío               | 4,00       | [[evaluaciones-de-desempeño\|Evaluación 360° preliminar]], 23/10/2026 |
+| Promedio 360° de Rocío                  | 4,10       | Ibídem                                                                |
 
 ## 3. Acciones ejecutadas
 
@@ -74,7 +74,7 @@ La hora adicional correspondió a la revisión extra del 27/01. La desviación q
 
 ## 8. Trazabilidad
 
-- Plan: [[11-matriz-de-competencias#Plan de Mejora de Competencias|Documento 11 — Plan de Mejora de Competencias]]
-- Línea base: [[13-evaluaciones-de-desempeño|Documento 13 — Evaluaciones de desempeño]]
+- Plan: [[matriz-de-competencias#Plan de Mejora de Competencias|Documento 11 — Plan de Mejora de Competencias]]
+- Línea base: [[evaluaciones-de-desempeño|Documento 13 — Evaluaciones de desempeño]]
 - Ficha: [[evaluaciones-de-desempeno/ficha-integral-rocio-pereyra|Ficha integral de Rocío Pereyra]]
 - Tablero: [[evaluacion-de-planes/index|Evaluación de Planes de Mejora]]

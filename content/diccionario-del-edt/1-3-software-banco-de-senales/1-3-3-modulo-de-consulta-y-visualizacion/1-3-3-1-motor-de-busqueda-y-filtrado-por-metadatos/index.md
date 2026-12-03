@@ -6,7 +6,7 @@ aliases:
   - "1.3.3.1"
 ---
 
-> [[06-diccionario-del-edt|Índice del Diccionario del EDT]] · Sección: 1.3 Software: Banco de Señales · Módulo: 1.3.3 Módulo de consulta y visualización
+> [[diccionario-del-edt|Índice del Diccionario del EDT]] · Sección: 1.3 Software: Banco de Señales · Módulo: 1.3.3 Módulo de consulta y visualización
 
 - **Código:** 1.3.3.1
 - **Denominación:** Motor de búsqueda y filtrado por metadatos
@@ -22,6 +22,6 @@ aliases:
 | [[diccionario-del-edt/1-3-software-banco-de-senales/1-3-3-modulo-de-consulta-y-visualizacion/1-3-3-1-motor-de-busqueda-y-filtrado-por-metadatos/1-3-3-1-b-implementar-la-ui-de-busqueda\|1.3.3.1.B]]          | Implementar la UI de búsqueda          |            28 h |    $380.000 |
 | [[diccionario-del-edt/1-3-software-banco-de-senales/1-3-3-modulo-de-consulta-y-visualizacion/1-3-3-1-motor-de-busqueda-y-filtrado-por-metadatos/1-3-3-1-c-funcionalidad-de-busqueda-e-indexacion\|1.3.3.1.C]] | Funcionalidad de búsqueda e indexación |            48 h |    $650.000 |
 
-- **Fechas:** Semanas 11 a 12 (Hito [[02-acta-de-constitucion#10. Cronograma de Hitos de Aceptación|H5]] — 29/01/2027).
+- **Fechas:** Semanas 11 a 12 (Hito [[acta-de-constitucion#10. Cronograma de Hitos de Aceptación|H5]] — 29/01/2027).
 - **Criterios de aceptación:** Tiempo de respuesta de consulta inferior a 500 ms sobre el catálogo de **30 registros semilla**, con prueba de escalabilidad a 1.000 registros indexados.
 - **Supuestos:** Los metadatos de las señales se encuentran completos y normalizados.

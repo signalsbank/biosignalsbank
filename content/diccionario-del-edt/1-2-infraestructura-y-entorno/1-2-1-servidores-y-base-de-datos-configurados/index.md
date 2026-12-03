@@ -6,7 +6,7 @@ aliases:
   - "1.2.1"
 ---
 
-> [[06-diccionario-del-edt|Índice del Diccionario del EDT]] · Sección: 1.2 Infraestructura y Entorno
+> [[diccionario-del-edt|Índice del Diccionario del EDT]] · Sección: 1.2 Infraestructura y Entorno
 
 - **Código:** 1.2.1
 - **Denominación:** Servidores y base de datos configurados

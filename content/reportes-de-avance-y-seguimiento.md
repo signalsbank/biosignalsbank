@@ -1,13 +1,12 @@
 ---
 project: BioSignal
-version: 1.2
+version: 1.3
 title: Reportes de Avance y Seguimiento
 aliases:
-  - "Reportes de Avance y Seguimiento"
   - "Reportes de avance"
   - "Informe de estado"
 authors: Mateo Astudillo, Ignacio Ávila
-date: 2026-12-01
+date: 2026-12-02
 ---
 
 # Reportes de Avance y Seguimiento
@@ -17,7 +16,7 @@ date: 2026-12-01
 
 ## 1. Propósito
 
-Comunicar de forma periódica y comparable el desempeño del proyecto frente a las líneas base del [[XX-plan-para-la-direccion-del-proyecto|Plan para la Dirección]], para que el Sponsor y el equipo decidan con la misma información.
+Comunicar de forma periódica y comparable el desempeño del proyecto frente a las líneas base del [[plan-para-la-direccion-del-proyecto|Plan para la Dirección]], para que el Sponsor y el equipo decidan con la misma información.
 
 ## 2. Cadencia y destinatarios
 
@@ -79,7 +78,7 @@ Las fechas son tentativas y se ajustan si un hito se mueve; lo que no se mueve e
 
 ## 7. Reporte RA-02 — corte al 01/12/2026
 
-> **Base del corte:** ejecución simulada del proyecto académico (T-10). Las fechas provienen del [[XX-diagrama-gant|Gantt]] y las horas y costos del [[06-diccionario-del-edt|Diccionario del EDT]] (horas estimadas × ARS 10.000/h, sin reservas de contingencia). No es un estado contable real.
+> **Base del corte:** ejecución simulada del proyecto académico (T-10). Las fechas provienen del [[diagrama-gant|Gantt]] y las horas y costos del [[diccionario-del-edt|Diccionario del EDT]] (horas estimadas × ARS 10.000/h, sin reservas de contingencia). No es un estado contable real.
 
 ### 7.1. Datos del reporte
 
@@ -141,13 +140,13 @@ Las fechas son tentativas y se ajustan si un hito se mueve; lo que no se mueve e
 
 ### 7.6. Riesgos
 
-| Riesgo | Descripción                            | Estado                | Respuesta en curso                                                   |
-| :----- | :------------------------------------- | :-------------------- | :------------------------------------------------------------------- |
-| **R1** | Demora en la entrega de EDF por el GAB | Materializado parcial | Lote completado con PhysioNet y registros sintéticos; H4 sin impacto |
-| **R2** | Bajo rendimiento del visualizador      | No materializado      | Pruebas de carga al inicio de la fase 4                              |
-| **R3** | Reducción de disponibilidad del equipo | En observación        | Margen H2–H3; sin impacto al corte                                   |
+| Riesgo   | Descripción                            | Estado                | Respuesta en curso                                                   |
+| :------- | :------------------------------------- | :-------------------- | :------------------------------------------------------------------- |
+| **R-01** | Demora en la entrega de EDF por el GAB | Materializado parcial | Lote completado con PhysioNet y registros sintéticos; H4 sin impacto |
+| **R-02** | Bajo rendimiento del visualizador      | No materializado      | Pruebas de carga al inicio de la fase 4                              |
+| **R-03** | Reducción de disponibilidad del equipo | En observación        | Margen H2–H3; sin impacto al corte                                   |
 
-No hay riesgos críticos (15–25) abiertos. El registro completo `R-01…R-12` sigue pendiente de publicación (sección 15 del [[00-contexto-del-proyecto|Contexto]]).
+No hay riesgos críticos (15–25) abiertos. Al corte, el registro completo `R-01…R-12` seguía pendiente de publicación; se publicó el 02/12/2026 en la [[matriz-de-riesgos|Matriz de Riesgos]], junto con los 69 riesgos de actividad y los riesgos bajos aceptados `R-13…R-22`.
 
 ### 7.7. Cambios
 
@@ -164,7 +163,7 @@ En el período se sumó **RFC-017** (24/11, adquisiciones y comunicaciones). Que
 
 1. Cerrar 1.3.1.1 (07/12) y ejecutar 1.3.1.2 (08–15/12) para H3.
 2. Iniciar 1.3.2.1 el 16/12 y emitir RA-03 el 15/12.
-3. **Decisión 1:** aprobar el [[XX-plan-para-la-direccion-del-proyecto|Plan para la Dirección]] v1.0.
+3. **Decisión 1:** aprobar el [[plan-para-la-direccion-del-proyecto|Plan para la Dirección]] v1.0.
 4. **Decisión 2:** ratificar RFC-004 (Acta v2.0) con el Sponsor.
 5. **Decisión 3:** resolver RFC-017 en el CCB.
 

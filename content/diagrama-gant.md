@@ -11,7 +11,7 @@ date: 2026-12-01
 
 # Diagrama de Gantt — BioSignal
 
-> **Fuente:** [[05-estructura-de-desglose-detrabajo|EDT (05)]], [[06-diccionario-del-edt|Diccionario del EDT (06)]] y [[02-acta-de-constitucion#10. Cronograma de Hitos de Aceptación|hitos del Acta (02)]]. Este documento ordena en el tiempo los paquetes de trabajo y sus hitos para el seguimiento del cronograma; **no reemplaza** al Diccionario, donde vive el detalle por actividad.
+> **Fuente:** [[estructura-de-desglose-detrabajo|EDT (05)]], [[diccionario-del-edt|Diccionario del EDT (06)]] y [[acta-de-constitucion#10. Cronograma de Hitos de Aceptación|hitos del Acta (02)]]. Este documento ordena en el tiempo los paquetes de trabajo y sus hitos para el seguimiento del cronograma; **no reemplaza** al Diccionario, donde vive el detalle por actividad.
 
 ## 1. Criterios del cronograma
 
@@ -96,7 +96,7 @@ gantt
 
 ### 2.1. Lectura del diagrama
 
-- El diagrama es **ejecutivo**: muestra los 20 paquetes y los hitos, no las 69 actividades. Las actividades, su estimación PERT y sus dependencias se consultan en el [[06-diccionario-del-edt|Diccionario del EDT (06)]], que es la fuente de detalle.
+- El diagrama es **ejecutivo**: muestra los 20 paquetes y los hitos, no las 69 actividades. Las actividades, su estimación PERT y sus dependencias se consultan en el [[diccionario-del-edt|Diccionario del EDT (06)]], que es la fuente de detalle.
 - Un Gantt con 69 barras dentro del ancho de lectura del sitio vuelve ilegibles las etiquetas; por eso el detalle por actividad no se duplica acá.
 - Los **hitos** se muestran con rombo y no consumen duración.
 - La actividad **1.1.5 Reportes de avance** se representa como barra continua porque es recurrente cada dos semanas; no implica dedicación exclusiva.
@@ -133,7 +133,7 @@ La cadena crítica planificada es la siguiente. Si una actividad de esta lista s
 2. **Dependencias de interfaz:** algunas actividades de 1.3.3 comienzan antes de que termine la actividad de backend de la que dependen funcionalmente, porque trabajan contra un contrato de API acordado. El cierre se valida al integrar.
 3. **Feriados:** no se descuentan feriados nacionales o institucionales; un feriado dentro de una semana con holgura no altera los hitos.
 4. **Reserva de riesgo:** la contingencia calculada en el Diccionario no se suma a las barras para no duplicar el seguimiento. Se controla como reserva del paquete.
-5. **Cambios:** cualquier cambio de alcance, plazo o dependencia que mueva un hito requiere RFC y actualización del [[09-gestion-y-control-de-cambios|Change Log]] y de este diagrama.
+5. **Cambios:** cualquier cambio de alcance, plazo o dependencia que mueva un hito requiere RFC y actualización del [[gestion-y-control-de-cambios|Change Log]] y de este diagrama.
 
 ## 5. Registro de cambios
 

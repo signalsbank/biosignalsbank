@@ -12,7 +12,7 @@ date: 2027-02-05
 
 # Resultados PM-05 — Pruebas de integración (equipo)
 
-> **Plan evaluado:** [[11-matriz-de-competencias#Plan de Mejora de Competencias|PM-05]] · **Tipo:** Capacitación · **Responsable:** Germán Herrera + Eber Chiecher · **Plazo:** 31/01/2027 · **Evaluación:** 05/02/2027
+> **Plan evaluado:** [[matriz-de-competencias#Plan de Mejora de Competencias|PM-05]] · **Tipo:** Capacitación · **Responsable:** Germán Herrera + Eber Chiecher · **Plazo:** 31/01/2027 · **Evaluación:** 05/02/2027
 
 ## 1. Brecha y acción
 
@@ -76,7 +76,7 @@ El taller se dictó con herramientas open source y sin compras.
 
 ## 8. Trazabilidad
 
-- Plan: [[11-matriz-de-competencias#Plan de Mejora de Competencias|Documento 11 — Plan de Mejora de Competencias]]
-- Línea base: [[13-evaluaciones-de-desempeño|Documento 13 — Evaluaciones de desempeño]]
-- Calidad: [[12-gestion-de-calidad|Documento 12 — Gestión de Calidad]]
+- Plan: [[matriz-de-competencias#Plan de Mejora de Competencias|Documento 11 — Plan de Mejora de Competencias]]
+- Línea base: [[evaluaciones-de-desempeño|Documento 13 — Evaluaciones de desempeño]]
+- Calidad: [[gestion-de-calidad|Documento 12 — Gestión de Calidad]]
 - Tablero: [[evaluacion-de-planes/index|Evaluación de Planes de Mejora]]

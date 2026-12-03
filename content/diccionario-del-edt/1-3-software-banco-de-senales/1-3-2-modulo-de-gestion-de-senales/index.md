@@ -4,7 +4,7 @@ version: 2
 title: "1.3.2 Módulo de gestión de señales"
 ---
 
-> Sección del [[06-diccionario-del-edt|Diccionario del EDT]].
+> Sección del [[diccionario-del-edt|Diccionario del EDT]].
 
 ## Paquetes de trabajo
 

@@ -6,7 +6,7 @@ aliases:
   - "1.2.2"
 ---
 
-> [[06-diccionario-del-edt|Índice del Diccionario del EDT]] · Sección: 1.2 Infraestructura y Entorno
+> [[diccionario-del-edt|Índice del Diccionario del EDT]] · Sección: 1.2 Infraestructura y Entorno
 
 - **Código:** 1.2.2
 - **Denominación:** Entornos de desarrollo y pruebas

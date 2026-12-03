@@ -12,7 +12,7 @@ date: 2027-01-08
 
 # Resultados PM-03 — Documentación de migraciones (Eber Chiecher)
 
-> **Plan evaluado:** [[11-matriz-de-competencias#Plan de Mejora de Competencias|PM-03]] · **Tipo:** Capacitación · **Responsable:** Eber Chiecher + PM · **Plazo:** 31/12/2026 · **Evaluación:** 08/01/2027
+> **Plan evaluado:** [[matriz-de-competencias#Plan de Mejora de Competencias|PM-03]] · **Tipo:** Capacitación · **Responsable:** Eber Chiecher + PM · **Plazo:** 31/12/2026 · **Evaluación:** 08/01/2027
 
 ## 1. Brecha y acción
 
@@ -25,11 +25,11 @@ date: 2027-01-08
 
 ## 2. Línea base
 
-| Métrica                                  | Línea base | Fuente                                                                   |
-| :--------------------------------------- | :--------- | :----------------------------------------------------------------------- |
-| Migraciones de octubre sin script `down` | 2 de 3     | Registro de migraciones, octubre 2026                                    |
-| Migraciones con aviso previo de 48 h     | 0 de 3     | Ibídem                                                                   |
-| RDS de Eber                              | 3,80       | [[13-evaluaciones-de-desempeño\|Evaluación 360° preliminar]], 23/10/2026 |
+| Métrica                                  | Línea base | Fuente                                                                |
+| :--------------------------------------- | :--------- | :-------------------------------------------------------------------- |
+| Migraciones de octubre sin script `down` | 2 de 3     | Registro de migraciones, octubre 2026                                 |
+| Migraciones con aviso previo de 48 h     | 0 de 3     | Ibídem                                                                |
+| RDS de Eber                              | 3,80       | [[evaluaciones-de-desempeño\|Evaluación 360° preliminar]], 23/10/2026 |
 
 ## 3. Acciones ejecutadas
 
@@ -75,7 +75,7 @@ El plan se ejecutó con el esfuerzo estimado y sin compras.
 
 ## 8. Trazabilidad
 
-- Plan: [[11-matriz-de-competencias#Plan de Mejora de Competencias|Documento 11 — Plan de Mejora de Competencias]]
-- Línea base: [[13-evaluaciones-de-desempeño|Documento 13 — Evaluaciones de desempeño]]
+- Plan: [[matriz-de-competencias#Plan de Mejora de Competencias|Documento 11 — Plan de Mejora de Competencias]]
+- Línea base: [[evaluaciones-de-desempeño|Documento 13 — Evaluaciones de desempeño]]
 - Ficha: [[evaluaciones-de-desempeno/ficha-integral-eber-chiecher|Ficha integral de Eber Chiecher]]
 - Tablero: [[evaluacion-de-planes/index|Evaluación de Planes de Mejora]]
