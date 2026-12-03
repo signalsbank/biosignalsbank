@@ -314,7 +314,7 @@ El Change Log es la referencia única del estado. Las filas de 6.1 conservan el 
 | :--------------------------------- | :---------- | :-------------: | :----------------------------------------------- | :------------------------ | :---------------------------------------------- |
 | Gestión de Adquisiciones           | `CI-DOC-06` |     `v1.3`      | RFC-017 (origen); sin RFC (escisión)             | Propuesto (pendiente CCB) | Registro de cambios de Gestión de Adquisiciones |
 | Gestión de Proveedores             | —           |     `v0.1`      | RFC-017 (contenido heredado); sin RFC (escisión) | Propuesto (pendiente CCB) | Registro de cambios de Gestión de Proveedores   |
-| 09 — Cambios y configuración (SCM) | `CI-DOC-07` |     `v1.8`      | RFC-020 (registro)                               | Aprobado                  | 7 de este documento                             |
+| 09 — Cambios y configuración (SCM) | `CI-DOC-07` |     `v1.8`      | RFC-020 (registro)                               | Propuesto (pendiente CCB) | 7 de este documento                             |
 | 10 — Gestión del Conocimiento      | `CI-DOC-08` |     `v2.0`      | RFC-011                                          | Aprobado                  | Registro de cambios del documento 10            |
 | 11 — Matriz de Competencias        | `CI-DOC-09` |     `v1.2`      | RFC-014 (ratifica RFC-009)                       | Aprobado                  | Registro de cambios del documento 11            |
 | 12 — Gestión de Calidad            | `CI-DOC-10` |     `v2.0`      | RFC-013 (reemplaza RFC-008 para Calidad)         | Aprobado                  | Registro de cambios del documento 12            |
