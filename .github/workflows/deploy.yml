@@ -16,8 +16,6 @@ concurrency:
 
 jobs:
   build:
-    # Plantilla heredada de Quartz v5: no se ejecuta en este repo (el sitio se publica en Render).
-    if: ${{ github.repository == 'jackyzha0/quartz' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -30,6 +28,18 @@ jobs:
         run: npm install
       - name: Install Quartz plugins
         run: npm run install-plugins
+      # Render compila con quartz.config.default.yaml (baseUrl de Render). Para Pages se
+      # genera quartz.config.yaml con el baseUrl del subpath; el loader de Quartz lo prefiere.
+      # No se commitea: si quedara en el repo, Render publicaría links de Pages.
+      - name: Generar configuración para GitHub Pages
+        run: |
+          node --input-type=module -e '
+          import fs from "node:fs";
+          import YAML from "yaml";
+          const cfg = YAML.parse(fs.readFileSync("quartz.config.default.yaml", "utf8"));
+          cfg.configuration.baseUrl = "signalsbank.github.io/biosignalsbank";
+          fs.writeFileSync("quartz.config.yaml", YAML.stringify(cfg));
+          '
       - name: Build Quartz
         run: npx quartz build
       - name: Upload artifact

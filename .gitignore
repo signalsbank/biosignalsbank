@@ -17,3 +17,5 @@ public/
 mcp.json
 .env
 .env.*
+# Generado por .github/workflows/deploy.yml; si se commitea, Render usa el baseUrl de Pages.
+quartz.config.yaml
