@@ -16,6 +16,8 @@ concurrency:
 
 jobs:
   build:
+    # Plantilla heredada de Quartz v5: no se ejecuta en este repo (el sitio se publica en Render).
+    if: ${{ github.repository == 'jackyzha0/quartz' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -26,6 +28,8 @@ jobs:
           node-version: 24
       - name: Install Dependencies
         run: npm install
+      - name: Install Quartz plugins
+        run: npm run install-plugins
       - name: Build Quartz
         run: npx quartz build
       - name: Upload artifact

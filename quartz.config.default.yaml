@@ -5,7 +5,7 @@ configuration:
   enablePopovers: true
   prefetch: viewport
   locale: es-ES
-  baseUrl: signalsbank.github.io/biosignalsbank
+  baseUrl: biosignalsbank.onrender.com
   ignorePatterns:
     - private
     - templates
@@ -14,7 +14,7 @@ configuration:
     - "borradores/**"
     - "consignas"
     - "consignas/**"
-    - "00-contexto-del-proyecto.md"
+    - "contexto-del-proyecto.md"
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
@@ -115,7 +115,7 @@ plugins:
   - source: "@quartz-community/og-image"
     enabled: true
   - source: "@quartz-community/cname"
-    enabled: true
+    enabled: false
   - source: "@quartz-community/canvas-page"
     enabled: true
   - source: "@quartz-community/content-page"
