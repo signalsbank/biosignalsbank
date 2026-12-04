@@ -29,7 +29,7 @@ Obtención de 30 registros EDF/EDF+ (15 ECG y 15 EEG) desde el GAB o, como respa
 
 ## Gestión del riesgo
 
-- **Riesgo:** Demora o faltante en la entrega de EDF por parte del GAB (R-01)
+- **Riesgo:** Demora o faltante en la entrega de EDF por parte del GAB (R-01) — [[matriz-de-riesgos#2.2 Infraestructura y Entorno (1.2)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 4
 - **Impacto (1-5):** 4
 - **Mitigación (preventiva):** Iniciar en paralelo la búsqueda de señales en PhysioNet y la generación de registros sintéticos desde la semana 1

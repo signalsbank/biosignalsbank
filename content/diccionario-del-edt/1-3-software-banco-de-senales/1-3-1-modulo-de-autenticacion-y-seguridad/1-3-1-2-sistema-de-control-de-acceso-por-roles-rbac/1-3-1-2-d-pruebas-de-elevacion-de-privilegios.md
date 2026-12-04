@@ -29,7 +29,7 @@ Casos de prueba de acceso indebido con el rol Consultor, verificación de respue
 
 ## Gestión del riesgo
 
-- **Riesgo:** Hallazgos críticos de elevación de privilegios no detectados antes del hito
+- **Riesgo:** Hallazgos críticos de elevación de privilegios no detectados antes del hito — [[matriz-de-riesgos#2.3 Autenticación y Seguridad (1.3.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 5
 - **Mitigación (preventiva):** Guion de pruebas basado en la matriz de roles y ejecución cruzada por un integrante distinto del autor del código

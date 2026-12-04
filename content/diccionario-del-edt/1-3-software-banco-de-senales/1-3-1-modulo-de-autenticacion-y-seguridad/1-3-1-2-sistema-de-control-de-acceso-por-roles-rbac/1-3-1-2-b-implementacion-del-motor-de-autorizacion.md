@@ -29,7 +29,7 @@ Middleware de autorización que aplica la matriz de roles en API y frontend, den
 
 ## Gestión del riesgo
 
-- **Riesgo:** Bypass de autorización por endpoints no protegidos o controles solo en el frontend
+- **Riesgo:** Bypass de autorización por endpoints no protegidos o controles solo en el frontend — [[matriz-de-riesgos#2.3 Autenticación y Seguridad (1.3.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 5
 - **Mitigación (preventiva):** Control obligatorio en backend para cada endpoint y revisión de rutas antes de habilitar el módulo

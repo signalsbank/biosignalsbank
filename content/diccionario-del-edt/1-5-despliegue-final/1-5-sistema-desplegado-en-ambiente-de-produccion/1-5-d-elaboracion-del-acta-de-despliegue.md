@@ -29,7 +29,7 @@ Documento que registra la versión desplegada, las evidencias de smoke test, la 
 
 ## Gestión del riesgo
 
-- **Riesgo:** Acta sin evidencias suficientes para demostrar la aceptación del despliegue
+- **Riesgo:** Acta sin evidencias suficientes para demostrar la aceptación del despliegue — [[matriz-de-riesgos#2.7 Despliegue Final (1.5)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 2
 - **Mitigación (preventiva):** Checklist de cierre con evidencias adjuntas y firma del PM y del responsable de infraestructura

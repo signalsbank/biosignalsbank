@@ -27,7 +27,7 @@ Relevar requerimientos operativos, de negocio y especificaciones de procesos par
 
 ## Gestión del riesgo
 
-- **Riesgo:** Conflictos de prioridad entre requerimientos de GAB y UNViMe
+- **Riesgo:** Conflictos de prioridad entre requerimientos de GAB y UNViMe — [[matriz-de-riesgos#2.1 Gestión del Proyecto (1.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 3
 - **P × I:** 6

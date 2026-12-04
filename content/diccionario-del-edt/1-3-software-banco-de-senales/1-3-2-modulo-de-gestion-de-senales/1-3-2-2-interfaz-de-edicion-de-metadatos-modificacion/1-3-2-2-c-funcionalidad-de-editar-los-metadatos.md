@@ -29,7 +29,7 @@ Backend que actualiza metadatos, aplica los catálogos y genera el registro de a
 
 ## Gestión del riesgo
 
-- **Riesgo:** La edición corrompe o reescribe la señal cruda original
+- **Riesgo:** La edición corrompe o reescribe la señal cruda original — [[matriz-de-riesgos#2.4 Gestión de Señales (1.3.2)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 5
 - **Mitigación (preventiva):** Metadatos en tabla separada, binario de solo lectura y prueba de integridad (hash) antes y después

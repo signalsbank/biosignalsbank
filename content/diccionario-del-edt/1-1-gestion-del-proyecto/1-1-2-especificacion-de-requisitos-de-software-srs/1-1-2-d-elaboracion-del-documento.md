@@ -27,7 +27,7 @@ Redactar la ERS formal con catálogo de requerimientos, criterios de aceptación
 
 ## Gestión del riesgo
 
-- **Riesgo:** Especificaciones ambiguas o vacíos en criterios de aceptación
+- **Riesgo:** Especificaciones ambiguas o vacíos en criterios de aceptación — [[matriz-de-riesgos#2.1 Gestión del Proyecto (1.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 4
 - **P × I:** 12

@@ -27,7 +27,7 @@ Distribuir el informe ejecutivo y realizar la reunión periódica de estado con 
 
 ## Gestión del riesgo
 
-- **Riesgo:** Desinterés o falta de lectura del reporte por parte de los interesados clave
+- **Riesgo:** Desinterés o falta de lectura del reporte por parte de los interesados clave — [[matriz-de-riesgos#2.1 Gestión del Proyecto (1.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 3
 - **P × I:** 6

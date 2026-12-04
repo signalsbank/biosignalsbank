@@ -27,7 +27,7 @@ Comprobar el cumplimiento de criterios de aceptación de entregables, verificar 
 
 ## Gestión del riesgo
 
-- **Riesgo:** Identificar actividades pendientes o entregables no conformes
+- **Riesgo:** Identificar actividades pendientes o entregables no conformes — [[matriz-de-riesgos#2.1 Gestión del Proyecto (1.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 4
 - **P × I:** 12

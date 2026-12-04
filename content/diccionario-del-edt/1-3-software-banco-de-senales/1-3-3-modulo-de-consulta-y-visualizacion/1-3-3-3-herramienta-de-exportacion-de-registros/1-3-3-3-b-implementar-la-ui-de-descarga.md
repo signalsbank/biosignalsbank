@@ -29,7 +29,7 @@ Botón de descarga con confirmación, indicador de progreso, manejo de error y c
 
 ## Gestión del riesgo
 
-- **Riesgo:** Estados de progreso, error y cancelación mal gestionados que dejan la pantalla bloqueada
+- **Riesgo:** Estados de progreso, error y cancelación mal gestionados que dejan la pantalla bloqueada — [[matriz-de-riesgos#2.5 Consulta y Visualización (1.3.3)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 3
 - **Mitigación (preventiva):** Reutilizar los componentes de estado de la carga (1.3.2.1) y probar interrupciones

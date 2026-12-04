@@ -29,7 +29,7 @@ Emisión y renovación de certificados TLS 1.3, configuración de HTTPS, program
 
 ## Gestión del riesgo
 
-- **Riesgo:** Certificado o respaldo mal configurado que impide cumplir TLS 1.3 y la política de backup
+- **Riesgo:** Certificado o respaldo mal configurado que impide cumplir TLS 1.3 y la política de backup — [[matriz-de-riesgos#2.2 Infraestructura y Entorno (1.2)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 5
 - **Mitigación (preventiva):** Verificar la cadena TLS y ejecutar una restauración de prueba antes de declarar el entorno operativo

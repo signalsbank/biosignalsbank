@@ -29,7 +29,7 @@ Maqueta del visor multicanal: área de señal, eje temporal, escalas de amplitud
 
 ## Gestión del riesgo
 
-- **Riesgo:** Definición de la experiencia de navegación y de las escalas clínicas que obliga a rediseñar
+- **Riesgo:** Definición de la experiencia de navegación y de las escalas clínicas que obliga a rediseñar — [[matriz-de-riesgos#2.5 Consulta y Visualización (1.3.3)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 3
 - **Mitigación (preventiva):** Prototipo navegable y validación con un docente/usuario antes de implementar

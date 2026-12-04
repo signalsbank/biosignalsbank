@@ -29,7 +29,7 @@ Consolidación de resultados, métricas de cobertura superior al 80 % en lógica
 
 ## Gestión del riesgo
 
-- **Riesgo:** Reporte incompleto que no permite demostrar el cumplimiento de cobertura
+- **Riesgo:** Reporte incompleto que no permite demostrar el cumplimiento de cobertura — [[matriz-de-riesgos#2.6 Aseguramiento de Calidad (1.4)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 2
 - **Mitigación (preventiva):** Plantilla única con resultados por módulo, cobertura y evidencia de ejecución revisada por QA

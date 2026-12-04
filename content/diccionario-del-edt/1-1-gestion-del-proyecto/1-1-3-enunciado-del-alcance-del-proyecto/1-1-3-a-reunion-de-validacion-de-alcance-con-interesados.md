@@ -27,7 +27,7 @@ Presentar y acordar con UNViMe, GAB y TIC el alcance del producto, los entregabl
 
 ## Gestión del riesgo
 
-- **Riesgo:** Expectativas divergentes entre los interesados sobre lo que incluye el MVP
+- **Riesgo:** Expectativas divergentes entre los interesados sobre lo que incluye el MVP — [[matriz-de-riesgos#2.1 Gestión del Proyecto (1.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 3
 - **P × I:** 9

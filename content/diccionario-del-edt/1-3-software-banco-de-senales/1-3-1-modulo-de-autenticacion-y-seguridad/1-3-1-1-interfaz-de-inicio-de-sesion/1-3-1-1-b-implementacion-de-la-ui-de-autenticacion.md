@@ -29,7 +29,7 @@ Construcción del formulario responsivo con validaciones en cliente, estados de 
 
 ## Gestión del riesgo
 
-- **Riesgo:** Incumplimiento de accesibilidad o comportamiento inconsistente entre navegadores
+- **Riesgo:** Incumplimiento de accesibilidad o comportamiento inconsistente entre navegadores — [[matriz-de-riesgos#2.3 Autenticación y Seguridad (1.3.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 2
 - **Mitigación (preventiva):** Pruebas de teclado, contraste y lectura con las dos últimas versiones de Chromium, Gecko y WebKit

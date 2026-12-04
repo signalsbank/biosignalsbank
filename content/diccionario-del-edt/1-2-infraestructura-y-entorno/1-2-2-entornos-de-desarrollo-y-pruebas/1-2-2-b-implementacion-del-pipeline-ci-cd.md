@@ -29,7 +29,7 @@ Pipeline automático que ejecuta compilación, análisis estático, pruebas y de
 
 ## Gestión del riesgo
 
-- **Riesgo:** Pipeline inestable o demasiado lento que bloquea las integraciones del equipo
+- **Riesgo:** Pipeline inestable o demasiado lento que bloquea las integraciones del equipo — [[matriz-de-riesgos#2.2 Infraestructura y Entorno (1.2)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 4
 - **Mitigación (preventiva):** Etapas mínimas obligatorias, caché de dependencias y ejecución de prueba sobre una rama de ensayo antes de activar la protección de `main`

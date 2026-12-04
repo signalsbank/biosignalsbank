@@ -27,7 +27,7 @@ Revisar observaciones con las partes interesadas, ajustar términos y formalizar
 
 ## Gestión del riesgo
 
-- **Riesgo:** Que no se apruebe por discrepancias en las restricciones o presupuesto
+- **Riesgo:** Que no se apruebe por discrepancias en las restricciones o presupuesto — [[matriz-de-riesgos#2.1 Gestión del Proyecto (1.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 4
 - **P × I:** 8

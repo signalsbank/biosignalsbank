@@ -29,7 +29,7 @@ Talleres de validación con los evaluadores designados, ejecución del guion “
 
 ## Gestión del riesgo
 
-- **Riesgo:** Disponibilidad limitada de los evaluadores para completar la UAT en la ventana prevista
+- **Riesgo:** Disponibilidad limitada de los evaluadores para completar la UAT en la ventana prevista — [[matriz-de-riesgos#2.6 Aseguramiento de Calidad (1.4)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 3
 - **Mitigación (preventiva):** Agendar las sesiones con anticipación y ofrecer un guion asincrónico de respaldo

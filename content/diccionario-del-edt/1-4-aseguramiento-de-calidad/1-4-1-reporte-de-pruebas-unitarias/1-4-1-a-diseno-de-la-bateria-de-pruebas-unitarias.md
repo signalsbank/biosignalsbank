@@ -29,7 +29,7 @@ Plan de pruebas por módulo con criterios de cobertura sobre la lógica crítica
 
 ## Gestión del riesgo
 
-- **Riesgo:** Cobertura insuficiente de la lógica crítica de negocio
+- **Riesgo:** Cobertura insuficiente de la lógica crítica de negocio — [[matriz-de-riesgos#2.6 Aseguramiento de Calidad (1.4)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 3
 - **Mitigación (preventiva):** Trazar cada caso de prueba a un requisito de la RTM y acordar el umbral de cobertura antes de ejecutar

@@ -27,7 +27,7 @@ Analizar viabilidad técnica, arquitectura preliminar, dependencias y esfuerzo d
 
 ## Gestión del riesgo
 
-- **Riesgo:** Subestimación de complejidad técnica o restricciones de integración
+- **Riesgo:** Subestimación de complejidad técnica o restricciones de integración — [[matriz-de-riesgos#2.1 Gestión del Proyecto (1.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 4
 - **P × I:** 8

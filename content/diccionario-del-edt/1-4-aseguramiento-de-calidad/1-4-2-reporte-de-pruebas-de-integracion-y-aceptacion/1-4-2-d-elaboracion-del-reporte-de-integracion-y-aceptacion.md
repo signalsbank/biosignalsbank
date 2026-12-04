@@ -29,7 +29,7 @@ Consolidación de resultados E2E, estrés y UAT, estado de defectos, evidencias 
 
 ## Gestión del riesgo
 
-- **Riesgo:** Defectos críticos o bloqueantes abiertos al momento del cierre de QA
+- **Riesgo:** Defectos críticos o bloqueantes abiertos al momento del cierre de QA — [[matriz-de-riesgos#2.6 Aseguramiento de Calidad (1.4)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 5
 - **Mitigación (preventiva):** Criterio de salida explícito (cero defectos críticos/bloqueantes) y revisión conjunta PM–QA antes de firmar

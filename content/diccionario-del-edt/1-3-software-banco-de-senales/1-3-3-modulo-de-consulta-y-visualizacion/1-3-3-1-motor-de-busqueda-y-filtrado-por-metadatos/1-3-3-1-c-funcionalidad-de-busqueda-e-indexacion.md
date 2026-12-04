@@ -29,7 +29,7 @@ Backend de indexación de metadatos y consulta multicriterio con paginación y o
 
 ## Gestión del riesgo
 
-- **Riesgo:** Consultas que superan los 500 ms o se degradan al escalar a 1.000 registros indexados
+- **Riesgo:** Consultas que superan los 500 ms o se degradan al escalar a 1.000 registros indexados — [[matriz-de-riesgos#2.5 Consulta y Visualización (1.3.3)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 4
 - **Mitigación (preventiva):** Índices sobre los campos de filtrado y benchmark con 1.000 registros sintéticos

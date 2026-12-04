@@ -29,7 +29,7 @@ Carga de los registros en el repositorio productivo con metadatos académicos co
 
 ## Gestión del riesgo
 
-- **Riesgo:** Registros duplicados, incompletos o mal catalogados que alteran el inventario semilla
+- **Riesgo:** Registros duplicados, incompletos o mal catalogados que alteran el inventario semilla — [[matriz-de-riesgos#2.2 Infraestructura y Entorno (1.2)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 3
 - **Mitigación (preventiva):** Validación automática de metadatos obligatorios y conciliación del conteo contra el inventario de origen

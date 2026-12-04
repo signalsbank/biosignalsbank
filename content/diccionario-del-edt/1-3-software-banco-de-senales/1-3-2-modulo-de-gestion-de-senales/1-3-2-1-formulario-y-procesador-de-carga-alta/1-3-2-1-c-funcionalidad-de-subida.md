@@ -29,7 +29,7 @@ Procesador backend que valida integridad, detecta el formato (EDF), extrae canal
 
 ## Gestión del riesgo
 
-- **Riesgo:** Archivos de hasta 50 MB que saturan la memoria o superan el tiempo máximo de 30 s
+- **Riesgo:** Archivos de hasta 50 MB que saturan la memoria o superan el tiempo máximo de 30 s — [[matriz-de-riesgos#2.4 Gestión de Señales (1.3.2)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 5
 - **Mitigación (preventiva):** Lectura por streaming/bloques y prueba de carga con un archivo de 50 MB

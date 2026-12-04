@@ -29,7 +29,7 @@ Definición de Docker Compose con frontend, backend, PostgreSQL y almacenamiento
 
 ## Gestión del riesgo
 
-- **Riesgo:** Diferencias entre entornos que provocan fallas que no se reproducen en local
+- **Riesgo:** Diferencias entre entornos que provocan fallas que no se reproducen en local — [[matriz-de-riesgos#2.2 Infraestructura y Entorno (1.2)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 3
 - **Mitigación (preventiva):** Fijar versiones de imágenes y documentar el arranque limpio desde cero antes de incorporar el entorno al flujo de trabajo

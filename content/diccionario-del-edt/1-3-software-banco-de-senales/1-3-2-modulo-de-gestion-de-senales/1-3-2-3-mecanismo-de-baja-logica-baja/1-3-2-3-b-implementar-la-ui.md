@@ -29,7 +29,7 @@ Botón de baja con confirmación y motivo obligatorio, y listado de bajas con op
 
 ## Gestión del riesgo
 
-- **Riesgo:** Baja accidental de un registro equivocado
+- **Riesgo:** Baja accidental de un registro equivocado — [[matriz-de-riesgos#2.4 Gestión de Señales (1.3.2)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 3
 - **Mitigación (preventiva):** Confirmación con motivo obligatorio y opción de restaurar

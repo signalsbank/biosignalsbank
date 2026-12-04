@@ -29,7 +29,7 @@ Maqueta responsiva de la pantalla de acceso con campos de usuario y contraseña,
 
 ## Gestión del riesgo
 
-- **Riesgo:** Flujo de autenticación poco claro que obliga a rediseñar la pantalla
+- **Riesgo:** Flujo de autenticación poco claro que obliga a rediseñar la pantalla — [[matriz-de-riesgos#2.3 Autenticación y Seguridad (1.3.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 2
 - **Mitigación (preventiva):** Validar la maqueta con el equipo y reutilizar los patrones visuales ya aprobados en el proyecto

@@ -29,7 +29,7 @@ Mecanismo de limitación de intentos, bloqueo de la cuenta al quinto error conse
 
 ## Gestión del riesgo
 
-- **Riesgo:** Ataque de fuerza bruta exitoso o bloqueo indebido de usuarios legítimos
+- **Riesgo:** Ataque de fuerza bruta exitoso o bloqueo indebido de usuarios legítimos — [[matriz-de-riesgos#2.3 Autenticación y Seguridad (1.3.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 4
 - **Mitigación (preventiva):** Rate limiting por IP y cuenta, con prueba de los umbrales de bloqueo y desbloqueo antes del cierre

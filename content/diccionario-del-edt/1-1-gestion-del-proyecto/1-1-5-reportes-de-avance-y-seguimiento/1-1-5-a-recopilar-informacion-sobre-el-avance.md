@@ -27,7 +27,7 @@ Recolectar datos de tareas concluidas, horas incurridas y estado de entregables 
 
 ## Gestión del riesgo
 
-- **Riesgo:** Carga incompleta o desactualizada de horas y tareas en el tablero
+- **Riesgo:** Carga incompleta o desactualizada de horas y tareas en el tablero — [[matriz-de-riesgos#2.1 Gestión del Proyecto (1.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 3
 - **P × I:** 9

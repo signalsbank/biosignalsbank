@@ -29,7 +29,7 @@ Formulario con selectores de catálogos cerrados, validación de campos y pantal
 
 ## Gestión del riesgo
 
-- **Riesgo:** Formulario con muchos campos que genera retrabajo
+- **Riesgo:** Formulario con muchos campos que genera retrabajo — [[matriz-de-riesgos#2.4 Gestión de Señales (1.3.2)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 3
 - **Mitigación (preventiva):** Reutilizar componentes de 1.3.2.1.B y hacer una revisión intermedia

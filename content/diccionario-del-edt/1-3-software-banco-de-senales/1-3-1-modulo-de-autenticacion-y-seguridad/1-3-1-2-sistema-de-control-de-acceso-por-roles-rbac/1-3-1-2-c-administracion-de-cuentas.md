@@ -29,7 +29,7 @@ Alta, baja y asignación de rol de cuentas por parte del Administrador, sin regi
 
 ## Gestión del riesgo
 
-- **Riesgo:** Cuentas huérfanas o roles mal asignados que persisten sin control
+- **Riesgo:** Cuentas huérfanas o roles mal asignados que persisten sin control — [[matriz-de-riesgos#2.3 Autenticación y Seguridad (1.3.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 3
 - **Mitigación (preventiva):** Revisión periódica del listado de cuentas y registro obligatorio de cada alta, baja o cambio de rol

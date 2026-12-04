@@ -27,7 +27,7 @@ Consolidar las líneas base (alcance, tiempo, costo) e integrar los planes de ge
 
 ## Gestión del riesgo
 
-- **Riesgo:** Inconsistencias entre las líneas base y los planes subsidiarios de gestión
+- **Riesgo:** Inconsistencias entre las líneas base y los planes subsidiarios de gestión — [[matriz-de-riesgos#2.1 Gestión del Proyecto (1.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 4
 - **P × I:** 8

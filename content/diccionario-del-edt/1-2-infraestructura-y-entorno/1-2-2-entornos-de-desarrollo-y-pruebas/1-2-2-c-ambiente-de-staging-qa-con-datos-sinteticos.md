@@ -29,7 +29,7 @@ Ambiente de _staging_ que replica la topología de producción, con dataset sint
 
 ## Gestión del riesgo
 
-- **Riesgo:** Uso accidental de registros reales o identificables en el ambiente de pruebas
+- **Riesgo:** Uso accidental de registros reales o identificables en el ambiente de pruebas — [[matriz-de-riesgos#2.2 Infraestructura y Entorno (1.2)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 5
 - **Mitigación (preventiva):** Carga exclusiva de señales sintéticas y control de acceso al ambiente de QA con credenciales separadas

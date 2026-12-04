@@ -29,7 +29,7 @@ Maqueta de la pantalla de consulta: caja de búsqueda libre, filtros por tipo de
 
 ## Gestión del riesgo
 
-- **Riesgo:** Criterios de filtrado y atributos de búsqueda poco claros que obligan a rediseñar
+- **Riesgo:** Criterios de filtrado y atributos de búsqueda poco claros que obligan a rediseñar — [[matriz-de-riesgos#2.5 Consulta y Visualización (1.3.3)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 2
 - **Mitigación (preventiva):** Validar las maquetas con el equipo/tutor antes de implementar

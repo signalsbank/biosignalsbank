@@ -27,7 +27,7 @@ Presentación ejecutiva del plan integrado ante el sponsor para autorizar el ini
 
 ## Gestión del riesgo
 
-- **Riesgo:** Rechazo u objeciones al cronograma propuesto o a la asignación de recursos
+- **Riesgo:** Rechazo u objeciones al cronograma propuesto o a la asignación de recursos — [[matriz-de-riesgos#2.1 Gestión del Proyecto (1.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 4
 - **P × I:** 8

@@ -29,7 +29,7 @@ Maqueta de la acción de descarga desde la ficha del registro: confirmación, av
 
 ## Gestión del riesgo
 
-- **Riesgo:** Flujo de descarga y mensajes de integridad poco claros para el usuario
+- **Riesgo:** Flujo de descarga y mensajes de integridad poco claros para el usuario — [[matriz-de-riesgos#2.5 Consulta y Visualización (1.3.3)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 2
 - **Mitigación (preventiva):** Reutilizar el patrón visual de las pantallas de gestión ya aprobadas

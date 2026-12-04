@@ -29,7 +29,7 @@ Alta de las máquinas virtuales o contenedores institucionales, configuración d
 
 ## Gestión del riesgo
 
-- **Riesgo:** Demora en la asignación de recursos por parte de la Dirección TIC
+- **Riesgo:** Demora en la asignación de recursos por parte de la Dirección TIC — [[matriz-de-riesgos#2.2 Infraestructura y Entorno (1.2)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 4
 - **Mitigación (preventiva):** Acordar por escrito el checklist de aprovisionamiento y solicitar los recursos al inicio de la semana 2

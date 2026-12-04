@@ -29,7 +29,7 @@ Maquetas de la pantalla de carga: zona de arrastrar y soltar, selector de archiv
 
 ## Gestión del riesgo
 
-- **Riesgo:** Requisitos del flujo de carga poco claros que obligan a rediseñar
+- **Riesgo:** Requisitos del flujo de carga poco claros que obligan a rediseñar — [[matriz-de-riesgos#2.4 Gestión de Señales (1.3.2)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 2
 - **Mitigación (preventiva):** Validar las maquetas con el equipo/tutor antes de implementar

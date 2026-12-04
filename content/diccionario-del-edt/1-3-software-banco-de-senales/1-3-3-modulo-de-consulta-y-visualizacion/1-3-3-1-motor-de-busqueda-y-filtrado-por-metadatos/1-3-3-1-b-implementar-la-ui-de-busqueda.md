@@ -29,7 +29,7 @@ Componente web de búsqueda con filtros combinables, chips de criterios activos,
 
 ## Gestión del riesgo
 
-- **Riesgo:** Combinaciones de filtros que generan estados inconsistentes o consultas vacías inesperadas
+- **Riesgo:** Combinaciones de filtros que generan estados inconsistentes o consultas vacías inesperadas — [[matriz-de-riesgos#2.5 Consulta y Visualización (1.3.3)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 3
 - **Mitigación (preventiva):** Definir una matriz de combinaciones de filtros y probar casos límite antes de cerrar la UI

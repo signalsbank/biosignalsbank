@@ -27,7 +27,7 @@ Presentar el enunciado al Sponsor y obtener la aprobación formal que habilita l
 
 ## Gestión del riesgo
 
-- **Riesgo:** Objeciones de último momento que retrasen la aprobación
+- **Riesgo:** Objeciones de último momento que retrasen la aprobación — [[matriz-de-riesgos#2.1 Gestión del Proyecto (1.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 3
 - **P × I:** 6

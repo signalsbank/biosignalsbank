@@ -29,7 +29,7 @@ Perfilado del renderizado, ajuste del bucle de dibujo y de la carga por fragment
 
 ## Gestión del riesgo
 
-- **Riesgo:** No alcanzar TTIS ≤ 2,5 s ni 30 FPS sostenidos en equipos de gama media
+- **Riesgo:** No alcanzar TTIS ≤ 2,5 s ni 30 FPS sostenidos en equipos de gama media — [[matriz-de-riesgos#2.5 Consulta y Visualización (1.3.3)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 4
 - **Mitigación (preventiva):** Presupuesto de rendimiento por release y medición con PerformanceObserver y DevTools

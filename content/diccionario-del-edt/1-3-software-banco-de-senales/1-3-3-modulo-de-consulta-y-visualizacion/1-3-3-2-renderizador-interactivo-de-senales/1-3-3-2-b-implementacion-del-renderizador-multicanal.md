@@ -29,7 +29,7 @@ Renderizador Canvas/WebGL con carga por fragmentos, dibujo sincronizado de hasta
 
 ## Gestión del riesgo
 
-- **Riesgo:** Renderizado por debajo de 30 FPS o bloqueo del navegador con 32 canales simultáneos
+- **Riesgo:** Renderizado por debajo de 30 FPS o bloqueo del navegador con 32 canales simultáneos — [[matriz-de-riesgos#2.5 Consulta y Visualización (1.3.3)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 5
 - **Mitigación (preventiva):** Carga por fragmentos, límite de canales por vista y prueba temprana con 32 canales

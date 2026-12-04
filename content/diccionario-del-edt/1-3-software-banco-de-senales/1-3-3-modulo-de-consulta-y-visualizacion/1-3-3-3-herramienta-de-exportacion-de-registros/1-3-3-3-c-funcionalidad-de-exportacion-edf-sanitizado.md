@@ -29,7 +29,7 @@ Endpoint de descarga que recupera el EDF/EDF+ persistido, verifica que esté san
 
 ## Gestión del riesgo
 
-- **Riesgo:** Entregar un archivo no sanitizado o con identidad residual del paciente en cabecera o anotaciones TAL
+- **Riesgo:** Entregar un archivo no sanitizado o con identidad residual del paciente en cabecera o anotaciones TAL — [[matriz-de-riesgos#2.5 Consulta y Visualización (1.3.3)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 5
 - **Mitigación (preventiva):** Verificación automática de cabecera/TAL y hash antes de habilitar la descarga

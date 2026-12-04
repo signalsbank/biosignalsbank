@@ -29,7 +29,7 @@ Maqueta del botón de baja, el cuadro de confirmación con motivo y la vista de 
 
 ## Gestión del riesgo
 
-- **Riesgo:** Diseño del motivo de baja poco claro (riesgo menor)
+- **Riesgo:** Diseño del motivo de baja poco claro (riesgo menor) — [[matriz-de-riesgos#2.4 Gestión de Señales (1.3.2)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 1
 - **Impacto (1-5):** 2
 - **Mitigación (preventiva):** Aceptar; reutilizar el estilo de los diálogos ya diseñados

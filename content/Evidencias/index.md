@@ -11,3 +11,11 @@ title: "Imágenes"
 ![Correo electrónico](email.png)
 
 ![Impedimentos en Discord](impedimentos-discord.png)
+
+![Email](evidencia-1.jpeg)
+
+![Email](evidencia-2.jpeg)
+
+![Email](evidencia-3.jpeg)
+
+![Email](evidencia-4.jpeg)

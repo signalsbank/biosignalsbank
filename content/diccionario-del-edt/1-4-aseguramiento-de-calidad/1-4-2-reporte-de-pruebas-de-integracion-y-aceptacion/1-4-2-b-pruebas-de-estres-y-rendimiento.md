@@ -29,7 +29,7 @@ Pruebas de concurrencia con 100 usuarios, verificación de TTIS ≤ 2,5 s, fluid
 
 ## Gestión del riesgo
 
-- **Riesgo:** No alcanzar los umbrales RNF-01, RNF-02, RNF-03 o RNF-04 en el ambiente de pruebas
+- **Riesgo:** No alcanzar los umbrales RNF-01, RNF-02, RNF-03 o RNF-04 en el ambiente de pruebas — [[matriz-de-riesgos#2.6 Aseguramiento de Calidad (1.4)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 5
 - **Mitigación (preventiva):** Escenarios de carga reproducibles y medición temprana en cada release para detectar regresiones de rendimiento

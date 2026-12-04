@@ -29,7 +29,7 @@ Persistencia de cada descarga con usuario, fecha, archivo, resultado y hash; con
 
 ## Gestión del riesgo
 
-- **Riesgo:** Descargas no registradas o registros de auditoría incompletos
+- **Riesgo:** Descargas no registradas o registros de auditoría incompletos — [[matriz-de-riesgos#2.5 Consulta y Visualización (1.3.3)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 4
 - **Mitigación (preventiva):** Registrar dentro de la misma transacción de la descarga y probar la inspección de logs

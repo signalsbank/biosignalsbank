@@ -27,7 +27,7 @@ Presentar el acta final y obtener la firma de aceptación definitiva y desvincul
 
 ## Gestión del riesgo
 
-- **Riesgo:** Resistencia de algún interesado en otorgar el cierre formal por disconformidades menores
+- **Riesgo:** Resistencia de algún interesado en otorgar el cierre formal por disconformidades menores — [[matriz-de-riesgos#2.1 Gestión del Proyecto (1.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 3
 - **P × I:** 6

@@ -29,7 +29,7 @@ Matriz que asigna permisos a los roles Administrador y Consultor por módulo y o
 
 ## Gestión del riesgo
 
-- **Riesgo:** Permisos ambiguos que habilitan acciones indebidas
+- **Riesgo:** Permisos ambiguos que habilitan acciones indebidas — [[matriz-de-riesgos#2.3 Autenticación y Seguridad (1.3.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 5
 - **Mitigación (preventiva):** Revisión de la matriz con el PM y QA y aprobación formal antes de implementar el motor de autorización

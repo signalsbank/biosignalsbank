@@ -27,7 +27,7 @@ Calcular métricas de valor ganado (EVM), contrastar cronograma real vs. plan y 
 
 ## Gestión del riesgo
 
-- **Riesgo:** Detección tardía de desviaciones críticas en la ruta principal del cronograma
+- **Riesgo:** Detección tardía de desviaciones críticas en la ruta principal del cronograma — [[matriz-de-riesgos#2.1 Gestión del Proyecto (1.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 4
 - **P × I:** 8

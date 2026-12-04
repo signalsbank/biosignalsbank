@@ -29,7 +29,7 @@ Ejecución de flujos completos de autenticación, carga, búsqueda, visualizaci�
 
 ## Gestión del riesgo
 
-- **Riesgo:** Defectos de integración detectados tarde, próximos al cierre de QA
+- **Riesgo:** Defectos de integración detectados tarde, próximos al cierre de QA — [[matriz-de-riesgos#2.6 Aseguramiento de Calidad (1.4)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 4
 - **Mitigación (preventiva):** Ejecutar flujos E2E sobre cada release candidato y mantener una lista priorizada de defectos bloqueantes

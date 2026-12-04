@@ -27,7 +27,7 @@ Elaborar el documento final de cierre con balance de alcance, costo, tiempo, lec
 
 ## Gestión del riesgo
 
-- **Riesgo:** Omisión de lecciones aprendidas críticas o falta de documentación de soporte
+- **Riesgo:** Omisión de lecciones aprendidas críticas o falta de documentación de soporte — [[matriz-de-riesgos#2.1 Gestión del Proyecto (1.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 2
 - **P × I:** 4

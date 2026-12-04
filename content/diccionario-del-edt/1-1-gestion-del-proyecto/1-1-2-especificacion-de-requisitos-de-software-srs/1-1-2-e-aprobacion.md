@@ -27,7 +27,7 @@ Presentar el documento ante referentes de UNViMe y GAB para firma y congelamient
 
 ## Gestión del riesgo
 
-- **Riesgo:** Que no se apruebe por disconformidad en el alcance acordado
+- **Riesgo:** Que no se apruebe por disconformidad en el alcance acordado — [[matriz-de-riesgos#2.1 Gestión del Proyecto (1.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 4
 - **P × I:** 8

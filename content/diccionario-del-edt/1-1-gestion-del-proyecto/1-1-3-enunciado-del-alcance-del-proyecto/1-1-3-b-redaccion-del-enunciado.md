@@ -27,7 +27,7 @@ Redactar el documento con alcance del producto y del proyecto, entregables EP/EJ
 
 ## Gestión del riesgo
 
-- **Riesgo:** Omisión de exclusiones o de criterios de aceptación medibles
+- **Riesgo:** Omisión de exclusiones o de criterios de aceptación medibles — [[matriz-de-riesgos#2.1 Gestión del Proyecto (1.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 4
 - **P × I:** 8

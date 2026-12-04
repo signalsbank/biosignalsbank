@@ -27,7 +27,7 @@ Identificar necesidades de los usuarios institucionales y requisitos funcionales
 
 ## Gestión del riesgo
 
-- **Riesgo:** Que no tengan las necesidades claras (que se requiera otra reunión)
+- **Riesgo:** Que no tengan las necesidades claras (que se requiera otra reunión) — [[matriz-de-riesgos#2.1 Gestión del Proyecto (1.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 3
 - **P × I:** 9

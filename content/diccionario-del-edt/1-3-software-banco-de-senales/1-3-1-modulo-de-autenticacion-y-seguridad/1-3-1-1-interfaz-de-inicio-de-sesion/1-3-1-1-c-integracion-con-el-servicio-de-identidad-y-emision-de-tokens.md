@@ -29,7 +29,7 @@ Validación de credenciales contra el servicio de identidad, emisión de tokens 
 
 ## Gestión del riesgo
 
-- **Riesgo:** Fuga de tokens o expiración incorrecta de la sesión de Administrador
+- **Riesgo:** Fuga de tokens o expiración incorrecta de la sesión de Administrador — [[matriz-de-riesgos#2.3 Autenticación y Seguridad (1.3.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 5
 - **Mitigación (preventiva):** Firmar tokens con secreto gestionado fuera del repositorio y probar la expiración automática a los 30 minutos

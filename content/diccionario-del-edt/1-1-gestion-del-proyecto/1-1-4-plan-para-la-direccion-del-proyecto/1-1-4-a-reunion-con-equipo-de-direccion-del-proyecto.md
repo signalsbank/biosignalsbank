@@ -27,7 +27,7 @@ Definir estrategia de gestión de alcance, cronograma, costos, calidad, recursos
 
 ## Gestión del riesgo
 
-- **Riesgo:** Falta de acuerdo en roles, responsabilidades o metodologías de trabajo
+- **Riesgo:** Falta de acuerdo en roles, responsabilidades o metodologías de trabajo — [[matriz-de-riesgos#2.1 Gestión del Proyecto (1.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 3
 - **P × I:** 6

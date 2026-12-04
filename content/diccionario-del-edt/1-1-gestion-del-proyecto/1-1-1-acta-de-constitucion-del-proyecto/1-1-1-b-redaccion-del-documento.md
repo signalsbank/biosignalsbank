@@ -27,7 +27,7 @@ Redactar el acta de constitución definiendo propósito, objetivos medibles, sup
 
 ## Gestión del riesgo
 
-- **Riesgo:** Ambigüedad en la definición del alcance inicial o criterios de éxito
+- **Riesgo:** Ambigüedad en la definición del alcance inicial o criterios de éxito — [[matriz-de-riesgos#2.1 Gestión del Proyecto (1.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 3
 - **P × I:** 9

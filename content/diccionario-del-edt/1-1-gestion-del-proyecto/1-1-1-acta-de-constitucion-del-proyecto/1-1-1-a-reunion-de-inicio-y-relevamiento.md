@@ -27,7 +27,7 @@ Relevar expectativas preliminares, justificación del proyecto y necesidades ini
 
 ## Gestión del riesgo
 
-- **Riesgo:** Inasistencia de actores clave o falta de alineación en objetivos
+- **Riesgo:** Inasistencia de actores clave o falta de alineación en objetivos — [[matriz-de-riesgos#2.1 Gestión del Proyecto (1.1)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 4
 - **P × I:** 8

@@ -29,7 +29,7 @@ Desplazamiento temporal fluido, zoom temporal y de amplitud global o por canal, 
 
 ## Gestión del riesgo
 
-- **Riesgo:** Conflictos entre los gestos de paneo, zoom y desplazamiento en pantallas táctiles
+- **Riesgo:** Conflictos entre los gestos de paneo, zoom y desplazamiento en pantallas táctiles — [[matriz-de-riesgos#2.5 Consulta y Visualización (1.3.3)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 3
 - **Mitigación (preventiva):** Definir una gestualidad mínima y probar en escritorio y móvil antes de cerrar la actividad

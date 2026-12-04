@@ -29,7 +29,7 @@ Configuración de TLS 1.3 en el dominio institucional, respaldo diario con RTO �
 
 ## Gestión del riesgo
 
-- **Riesgo:** Respaldo no restaurable o monitoreo incompleto que afecta la disponibilidad
+- **Riesgo:** Respaldo no restaurable o monitoreo incompleto que afecta la disponibilidad — [[matriz-de-riesgos#2.7 Despliegue Final (1.5)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 5
 - **Mitigación (preventiva):** Prueba de restauración completa y validación de alertas antes de declarar la puesta en producción

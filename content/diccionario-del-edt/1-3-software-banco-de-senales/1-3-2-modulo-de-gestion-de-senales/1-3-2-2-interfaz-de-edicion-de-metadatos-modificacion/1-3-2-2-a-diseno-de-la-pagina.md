@@ -29,7 +29,7 @@ Maqueta del formulario de edición y de la vista de historial de cambios
 
 ## Gestión del riesgo
 
-- **Riesgo:** Catálogos de diagnósticos mal definidos que obligan a rehacer el diseño
+- **Riesgo:** Catálogos de diagnósticos mal definidos que obligan a rehacer el diseño — [[matriz-de-riesgos#2.4 Gestión de Señales (1.3.2)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 3
 - **Mitigación (preventiva):** Definir un catálogo cerrado reducido antes de diseñar

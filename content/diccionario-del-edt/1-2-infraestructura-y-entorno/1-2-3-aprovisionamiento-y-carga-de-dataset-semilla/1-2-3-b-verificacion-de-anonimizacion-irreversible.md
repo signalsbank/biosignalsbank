@@ -29,7 +29,7 @@ Revisión de cabeceras, anotaciones TAL y metadatos para eliminar información p
 
 ## Gestión del riesgo
 
-- **Riesgo:** PII residual no detectada en cabecera, TAL o metadatos
+- **Riesgo:** PII residual no detectada en cabecera, TAL o metadatos — [[matriz-de-riesgos#2.2 Infraestructura y Entorno (1.2)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 5
 - **Mitigación (preventiva):** Checklist de campos identificables y revisión cruzada por un segundo integrante antes de aprobar cada lote

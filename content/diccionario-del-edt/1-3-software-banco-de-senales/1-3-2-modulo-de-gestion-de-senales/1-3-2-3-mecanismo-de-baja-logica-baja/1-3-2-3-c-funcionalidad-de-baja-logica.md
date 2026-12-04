@@ -29,7 +29,7 @@ Baja lógica, guarda fecha y motivo, excluye bajas de las búsquedas y permite l
 
 ## Gestión del riesgo
 
-- **Riesgo:** Registros dados de baja que siguen apareciendo en consultas
+- **Riesgo:** Registros dados de baja que siguen apareciendo en consultas — [[matriz-de-riesgos#2.4 Gestión de Señales (1.3.2)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 4
 - **Mitigación (preventiva):** Filtro único en la capa de consulta y pruebas de búsqueda

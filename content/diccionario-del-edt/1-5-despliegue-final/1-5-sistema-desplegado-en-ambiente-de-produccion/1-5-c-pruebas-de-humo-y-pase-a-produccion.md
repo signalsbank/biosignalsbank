@@ -29,7 +29,7 @@ Ejecución de pruebas de humo sobre los flujos críticos en producción, verific
 
 ## Gestión del riesgo
 
-- **Riesgo:** Falla en producción que obliga a revertir el despliegue fuera de la ventana prevista
+- **Riesgo:** Falla en producción que obliga a revertir el despliegue fuera de la ventana prevista — [[matriz-de-riesgos#2.7 Despliegue Final (1.5)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 5
 - **Mitigación (preventiva):** Plan de reversión documentado y smoke test ejecutado primero en staging sobre la misma versión

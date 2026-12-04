@@ -29,7 +29,7 @@ Componente web de carga con arrastrar y soltar, previsualización de metadatos d
 
 ## Gestión del riesgo
 
-- **Riesgo:** Incompatibilidad del arrastrar y soltar entre navegadores
+- **Riesgo:** Incompatibilidad del arrastrar y soltar entre navegadores — [[matriz-de-riesgos#2.4 Gestión de Señales (1.3.2)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 3
 - **Mitigación (preventiva):** Usar una librería de componentes probada y probar en al menos 2 navegadores

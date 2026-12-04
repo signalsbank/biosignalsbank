@@ -29,7 +29,7 @@ Alta del registro en la base de datos: guarda los metadatos extraídos, los vinc
 
 ## Gestión del riesgo
 
-- **Riesgo:** Inconsistencia entre metadatos y archivo si falla la operación a mitad de camino
+- **Riesgo:** Inconsistencia entre metadatos y archivo si falla la operación a mitad de camino — [[matriz-de-riesgos#2.4 Gestión de Señales (1.3.2)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 4
 - **Mitigación (preventiva):** Guardar en una transacción atómica con rollback

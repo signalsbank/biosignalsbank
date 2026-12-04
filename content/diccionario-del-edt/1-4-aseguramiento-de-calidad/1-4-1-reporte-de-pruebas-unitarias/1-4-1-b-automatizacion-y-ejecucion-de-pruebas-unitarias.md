@@ -29,7 +29,7 @@ Implementación y ejecución de pruebas automatizadas sobre algoritmos de proces
 
 ## Gestión del riesgo
 
-- **Riesgo:** Pruebas inestables (_flaky_) que reducen la confianza en el pipeline
+- **Riesgo:** Pruebas inestables (_flaky_) que reducen la confianza en el pipeline — [[matriz-de-riesgos#2.6 Aseguramiento de Calidad (1.4)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 3
 - **Mitigación (preventiva):** Aislar dependencias externas, fijar datos de prueba y repetir la suite en el pipeline antes de habilitarla como obligatoria

@@ -29,7 +29,7 @@ Instalación y ajuste de PostgreSQL, esquema inicial de metadatos, repositorio d
 
 ## Gestión del riesgo
 
-- **Riesgo:** Capacidad o latencia insuficiente para almacenar y recuperar archivos de hasta 50 MB
+- **Riesgo:** Capacidad o latencia insuficiente para almacenar y recuperar archivos de hasta 50 MB — [[matriz-de-riesgos#2.2 Infraestructura y Entorno (1.2)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 3
 - **Impacto (1-5):** 4
 - **Mitigación (preventiva):** Prueba de escritura y lectura con archivos de 50 MB y dimensionamiento del volumen antes de habilitar el entorno

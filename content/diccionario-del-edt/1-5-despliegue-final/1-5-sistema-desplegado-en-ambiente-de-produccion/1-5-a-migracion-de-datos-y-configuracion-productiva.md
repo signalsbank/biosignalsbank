@@ -29,7 +29,7 @@ Migración del esquema y del dataset a la infraestructura productiva, configurac
 
 ## Gestión del riesgo
 
-- **Riesgo:** Pérdida o corrupción de datos durante la migración al ambiente productivo
+- **Riesgo:** Pérdida o corrupción de datos durante la migración al ambiente productivo — [[matriz-de-riesgos#2.7 Despliegue Final (1.5)|Matriz de Riesgos]]
 - **Probabilidad (1-5):** 2
 - **Impacto (1-5):** 5
 - **Mitigación (preventiva):** Ensayo de migración sobre una copia, respaldo previo y verificación del conteo e integridad al finalizar
